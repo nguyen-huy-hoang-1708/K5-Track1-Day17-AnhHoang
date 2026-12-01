@@ -1,41 +1,18 @@
 # K5-Track1-Day17-AnhHoang — Problem Interview · Case mở: Tóm tắt nhóm chat chưa đọc
 
----
+## Chặng 1 — Problem Hypothesis Brief
 
-## 1. Case đã chọn
+### 1. Solution 
 
-**Case mở — Nhắn tin (Zalo / Messenger): Tóm tắt nhóm chat chưa đọc** 
+**Case đã chọn:** Case mở — Nhắn tin (Zalo / Messenger): Tóm tắt nhóm chat chưa đọc.
 
-| | |
-|---|---|
-| Tên nhóm | AnhHoang |
-| Case | Case mở — Nhắn tin (Zalo / Messenger): Tóm tắt nhóm chat chưa đọc |
-
-**Thành viên** (xem thêm [TEAM.md](TEAM.md)):
-
-| Họ tên | Mã học viên |
-|---|---|
-| Nguyễn Huy Hoàng | 2A202603366 |
-| Trương Anh Đức | 2A202604096 |
-| Nguyễn Hoàng Trung | 2A202603826 |
-
----
-
-## 2. Problem Hypothesis Brief (Chặng 1)
-
-Mọi nội dung dưới đây là **hypothesis**, chưa phải fact về user.
-
-### 2.1 Solution — gỡ solution khỏi hình thức cụ thể
-
-**Solution directive (nguyên văn):** Khi người dùng mở một nhóm chat có nhiều tin chưa đọc, trên cùng hiện nút "Tóm tắt". AI dùng các tin chưa đọc, file và ảnh trong nhóm để: (1) tóm tắt các chủ đề chính đã bàn; (2) đánh dấu tin có nhắc tên mình hoặc đang chờ mình trả lời; (3) nhận ra các thông báo có hạn, ví dụ "nộp file trước 9h tối mai"; (4) cho nhảy thẳng tới tin gốc của từng ý.
+**Solution directive:** Khi người dùng mở một nhóm chat có nhiều tin chưa đọc, trên cùng hiện nút "Tóm tắt". AI dùng các tin chưa đọc, file và ảnh trong nhóm để: (1) tóm tắt các chủ đề chính đã bàn; (2) đánh dấu tin có nhắc tên mình hoặc đang chờ mình trả lời; (3) nhận ra các thông báo có hạn, ví dụ "nộp file trước 9h tối mai"; (4) cho nhảy thẳng tới tin gốc của từng ý.
 
 **Phần mô tả giao diện / tên feature / công nghệ:** nút "Tóm tắt", vị trí "trên cùng", "AI", "nhảy thẳng tới tin gốc", "thêm hạn vào nhắc việc".
 
-**Capability trung tính:** Giúp một người quay lại cuộc trò chuyện nhóm sau một thời gian vắng **nhận ra được những gì đòi hỏi mình hành động** (trả lời, làm việc, nhớ hạn) mà không phải đọc lại toàn bộ.
+**Capability trung tính:** Giúp một người quay lại cuộc trò chuyện nhóm sau một thời gian vắng nhận ra được những gì đòi hỏi mình hành động (trả lời, làm việc, nhớ hạn) mà không phải đọc lại toàn bộ.
 
-> Cách triển khai được giao (AI tóm tắt) không phải cách duy nhất — xem Solution Parking Lot ở 2.7.
-
-### 2.2 Change — chuỗi thay đổi được kỳ vọng
+### 2. Change — Làm lộ chuỗi thay đổi được kỳ vọng
 
 **Solution → user *biết* ngay có gì liên quan tới mình → user *xử lý* (trả lời, làm, ghi hạn) đúng lúc thay vì bỏ sót hoặc đọc hết → Outcome: ít việc / hạn / câu hỏi bị lỡ, nhóm phối hợp trơn tru hơn, user bớt thời gian đọc lại**
 
@@ -45,7 +22,7 @@ Mọi nội dung dưới đây là **hypothesis**, chưa phải fact về user.
 
 **Output vs outcome:** bản tóm tắt, danh sách cần trả lời, danh sách hạn là *output* team tạo ra. Việc user có thực sự trả lời đúng hạn, nộp bài đúng hạn là *outcome* team chỉ ảnh hưởng được. Nếu user đọc tóm tắt nhưng vẫn không hành động (ví dụ vẫn quên vì không ghi hạn lại) thì outcome không xảy ra.
 
-### 2.3 Actor
+### 3. Actor — Xác định các nhóm người có liên quan
 
 | Actor | Họ đang làm gì? | Pain hoặc hậu quả có thể có | Họ hưởng lợi thế nào? |
 |---|---|---|---|
@@ -60,7 +37,7 @@ Mọi nội dung dưới đây là **hypothesis**, chưa phải fact về user.
 
 **Vì sao chọn nhánh này:** đây là người trực tiếp ở trong situation mà directive mô tả; phỏng vấn được ngay trong giờ lab (học viên ngoài nhóm) và có thể nhớ một lần cụ thể trong 7 ngày gần đây. Actor "người đăng thông báo" được giữ lại làm nhánh thay thế nếu evidence cho thấy người quay lại không thực sự thấy đau.
 
-### 2.4 Situation & Job
+### 4. Situation & Job — User đang cố làm gì trong tình huống nào?
 
 Tình huống bắt đầu: vừa tan học / tan làm / ngủ dậy, mở điện thoại thấy nhóm lớp hoặc nhóm đồ án có hàng chục–hàng trăm tin chưa đọc
 → User muốn: biết có việc gì mình phải làm, phải trả lời hoặc hạn nào phải nhớ
@@ -71,19 +48,17 @@ Tình huống bắt đầu: vừa tan học / tan làm / ngủ dậy, mở đi�
 
 **JTBD Hypothesis:** Khi tôi quay lại một nhóm chat đông sau một thời gian không đọc, tôi muốn nắm được điều gì đang chờ tôi làm, trả lời hoặc nhớ hạn, để có thể không bỏ lỡ việc của mình và không bị nhóm coi là thiếu trách nhiệm.
 
-### 2.5 Pain — hai cách giải thích cạnh tranh
+### 5. Pain — Viết các cách giải thích cạnh tranh
 
 **Pain Hypothesis A — bỏ sót:** Khi quay lại nhóm chat lớp / đồ án có rất nhiều tin chưa đọc, sinh viên gặp khó khăn trong việc nhận ra câu hỏi, việc được giao và hạn chót dành cho mình vì những tin này bị trộn lẫn trong chat xã giao và không có dấu hiệu nào làm chúng nổi bật, dẫn đến bỏ sót hoặc phản hồi trễ (trễ nộp, bị nhắc lại, bị trách).
 
 **Pain Hypothesis B — tốn công / lo lắng, không bỏ sót:** Khi quay lại nhóm chat có rất nhiều tin chưa đọc, sinh viên gặp khó khăn trong việc biết có cần đọc hay không vì không thể đoán được trong đó có gì quan trọng, nên phải đọc hết "cho chắc", dẫn đến tốn thời gian và mệt mỏi — nhưng hiếm khi thực sự bỏ sót việc gì (vì đã có @mention, tin ghim, LMS, bạn bè nhắc).
 
-*(Nhánh C dự phòng: pain chính không nằm ở người đọc mà ở người đăng thông báo — họ phải nhắc lại nhiều lần vì người khác không đọc.)*
-
 **Giả thuyết chọn điều tra trước:** A
 
 **Lý do chọn:** A có hậu quả quan sát được (trễ nộp, bị nhắc, bị trách) nên user dễ kể lại thành một sự kiện cụ thể; và A là giả định rủi ro nhất của directive — nếu user không bao giờ thực sự bỏ sót gì, phần "đánh dấu tin cần trả lời" và "nhận ra hạn" mất phần lớn giá trị và nhóm cần chuyển sang B hoặc C.
 
-### 2.6 Evidence Map
+### 6. Evidence — Xác định điều cần tìm trước khi viết câu hỏi
 
 | Cần kiểm tra | Evidence làm nhóm tin hơn | Evidence làm nhóm nghi ngờ hoặc bác bỏ |
 |---|---|---|
@@ -93,7 +68,7 @@ Tình huống bắt đầu: vừa tan học / tan làm / ngủ dậy, mở đi�
 | Consequence tồn tại | Hậu quả cụ thể: trễ nộp, mất điểm, bị nhắc trước nhóm, phải xin lỗi, phải làm gấp | Hậu quả chỉ là "hơi phiền" |
 | Pattern có lặp | Xảy ra nhiều lần / tuần; lần gần nhất trước đó cũng nhớ được | Chỉ xảy ra một lần, trong dịp đặc biệt |
 
-### 2.7 Chốt Problem Hypothesis và park solution
+### Chốt Problem Hypothesis và park solution
 
 **Problem Hypothesis mang sang Chặng 2:** Sinh viên quay lại nhóm chat lớp / đồ án sau vài giờ vắng thường gặp rất nhiều tin chưa đọc, trong đó câu hỏi, việc được giao và hạn chót dành cho họ bị lẫn trong chat xã giao; vì không nhận ra kịp, họ đã từng bỏ sót hoặc phản hồi trễ và chịu hậu quả cụ thể (trễ nộp, bị nhắc, bị trách).
 
@@ -119,14 +94,11 @@ Tình huống bắt đầu: vừa tan học / tan làm / ngủ dậy, mở đi�
 | 4 | Quy ước nhóm: mọi hạn / giao việc đăng theo mẫu cố định và ghim lại | Không AI |
 | 5 | Bộ lọc "chỉ xem tin @mình, tin trả lời mình và tin của admin" | Không AI |
 | 6 | Lớp trưởng gửi bản điểm tin cuối ngày | Không AI |
-
 ---
 
-## 3. Conversation Guide — phiên bản cuối (Chặng 2, đã sửa ở Chặng 4)
+## Chặng 2 — Conversation Guide 
 
-> Phiên bản v1 bên dưới. Sau phỏng vấn, ghi các thay đổi vào **bảng 3.8** và sửa thẳng câu hỏi trong guide.
-
-### 3.1 Big 3
+### Big 3
 
 | Điều cần học | Evidence cần tìm | Điều gì khiến nhóm xem lại giả thuyết? |
 |---|---|---|
@@ -134,23 +106,21 @@ Tình huống bắt đầu: vừa tan học / tan làm / ngủ dậy, mở đi�
 | 2. ⚠️ *(câu "đáng sợ")* User **đã từng bỏ sót** câu hỏi, việc, hạn nằm trong chat chưa — **hậu quả** là gì | Một sự kiện cụ thể: cái gì bị lỡ, phát hiện ra thế nào, hậu quả | Không có lần nào, hoặc lỡ nhưng không có hậu quả → Pain A yếu, xem lại B / C |
 | 3. User đang **xoay xở bằng cách nào** và cách đó có đủ không | Workaround cụ thể + công sức; lần gần nhất workaround thất bại | @mention / ghim / hỏi bạn đã giải quyết đủ |
 
-### 3.2 Tiêu chí tuyển người
+### Tiêu chí tuyển người
 
 Chúng tôi cần nói chuyện với người đã **mở một nhóm chat học tập hoặc công việc có rất nhiều tin chưa đọc (khoảng 50 tin trở lên) và phải kéo lên đọc lại** trong vòng **7** ngày gần đây.
 
 **Recruitment check:** "Trong 7 ngày qua, bạn có lần nào mở một nhóm chat lớp hoặc nhóm làm việc mà thấy rất nhiều tin chưa đọc không? Khoảng bao nhiêu tin?" — chỉ dùng để tuyển đúng người, không tính là evidence chính.
 
-### 3.3 Lời mở đầu
+### Lời mở đầu
 
 "Mình đang tìm hiểu cách mọi người theo dõi các nhóm chat đông người trong học tập và công việc. Không có câu trả lời đúng hay sai, mình cũng không giới thiệu sản phẩm nào cả — mình chỉ muốn nghe về những lần cụ thể đã xảy ra với bạn. Mình xin phép ghi âm để nghe lại, bản ghi chỉ dùng cho bài học và không chia sẻ công khai. Bạn đồng ý không?"
 
-*(Chỉ bắt đầu ghi khi họ đồng ý. Không nhắc AI, "tóm tắt", "tính năng".)*
-
-### 3.4 Story opener
+### Story opener
 
 "Kể mình nghe về **lần gần nhất** bạn mở một nhóm chat và thấy rất nhiều tin chưa đọc?"
 
-### 3.5 Big 3 Questions
+### Big 3 Questions
 
 | Điều cần học | Câu hỏi sẽ dùng |
 |---|---|
@@ -158,7 +128,7 @@ Chúng tôi cần nói chuyện với người đã **mở một nhóm chat họ
 | 2. Đã từng bỏ sót, hậu quả | "Có lần nào bạn biết muộn một việc, một câu hỏi hay một hạn nộp vì nó nằm trong nhóm chat không? Kể lần gần nhất." · "Bạn phát hiện ra bằng cách nào? Chuyện đó dẫn tới điều gì?" |
 | 3. Workaround | "Lần gần nhất thấy có hạn nộp trong chat, bạn đã làm gì với thông tin đó?" · "Khi cần tìm lại một tin hay file cũ trong nhóm, lần gần nhất bạn làm thế nào?" |
 
-### 3.6 Probe bank (chỉ dùng khi cần đào sâu)
+### Probe bank (chỉ dùng khi cần đào sâu)
 
 - "Lúc đó chuyện gì xảy ra tiếp theo?"
 - "Bạn đã làm gì?"
@@ -176,7 +146,7 @@ Chúng tôi cần nói chuyện với người đã **mở một nhóm chat họ
 | Câu chung chung / lời hứa tương lai ("thường thì…", "chắc mình sẽ…") | Anchor | "Lần gần nhất chuyện đó xảy ra là khi nào?" |
 | Ý tưởng / feature request ("giá mà có cái tự tóm tắt…") | Dig | "Điều đó giúp bạn làm được gì? Hiện tại bạn xử lý ra sao?" → ghi vào Solution Parking Lot |
 
-### 3.7 Kết thúc
+### Kết thúc
 
 - "Có điều gì về chuyện theo dõi nhóm chat mà mình chưa hỏi nhưng bạn nghĩ mình nên biết?"
 - "Tuần sau nhóm mình có thể nhờ bạn khoảng 15 phút nữa, mình xin cách liên lạc được không?" *(ghi vào `interview/<MHV>-notes.md` — cần cho lab ngày 19)*
@@ -190,7 +160,7 @@ Chúng tôi cần nói chuyện với người đã **mở một nhóm chat họ
 - [ ] Interviewee đã qua recruitment check
 - [ ] Mỗi thành viên biết mình phỏng vấn ai
 
-### 3.8 Thay đổi sau phỏng vấn (Chặng 4)
+### Thay đổi sau phỏng vấn (Chặng 4)
 
 | Câu cũ | Câu mới | Vì sao (dẫn chứng từ bản ghi: phút, chuyện gì xảy ra) |
 |---|---|---|
@@ -199,7 +169,7 @@ Chúng tôi cần nói chuyện với người đã **mở một nhóm chat họ
 
 ---
 
-## 4. Practice Reflection (Chặng 4 — mỗi thành viên tự viết sau khi nghe lại bản ghi, không dùng AI)
+## Chặng 4 — Practice Reflection (mỗi thành viên tự viết sau khi nghe lại bản ghi, không dùng AI)
 
 ### Nguyễn Huy Hoàng — 2A202603366
 
@@ -230,7 +200,7 @@ Chúng tôi cần nói chuyện với người đã **mở một nhóm chat họ
 
 ---
 
-## 5. AI Support Log
+## AI Support Log
 
 | Chặng | Ai dùng | AI đã giúp gì | Điểm sai / hời hợt | Nhóm đã tự sửa thế nào |
 |---|---|---|---|---|
