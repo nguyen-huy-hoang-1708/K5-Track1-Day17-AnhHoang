@@ -205,6 +205,19 @@ Chúng tôi cần nói chuyện với người đã **mở một nhóm chat họ
 
 ### Bảng gom insight
 
+> Cột "Người dùng đã nói hoặc làm gì" chỉ ghi điều đã xảy ra, nguyên văn từ transcript (dấu " / " là chỗ xuống dòng trong transcript). Cột "Nhóm hiểu" là suy đoán của nhóm.
+
+| Thành viên | Người dùng đã nói hoặc làm gì? (nguyên văn) | Nhóm hiểu điều đó nghĩa là gì? | Với giả thuyết của nhóm |
+|---|---|---|---|
+| Nguyễn Huy Hoàng (phỏng vấn Hưng) | "Thật ra thì ngày nào mình cũng gặp phải vì mình có quá nhiều nhóm chat và mình loay hoay mình không biết mở thông tin ở nhóm nào" (00:24) | Khó khăn bắt đầu **trước** khi mở một nhóm cụ thể: phải chọn nhóm nào giữa quá nhiều nhóm | Situation: **ủng hộ**. Nằm ngoài giả thuyết ban đầu (nhánh mới: ưu tiên giữa nhiều nhóm) |
+| Nguyễn Huy Hoàng (phỏng vấn Hưng) | "À không, 15 phút trong cái phiên đó để mình tìm kiếm lại những cái thông tin mà mình đã bỏ lỡ" (01:42) | Tìm lại thông tin đã lỡ tốn công đáng kể mỗi lần | Pain B (tốn công): **ủng hộ** |
+| Trương Anh Đức (phỏng vấn Thu) | "Hôm đấy là buổi chiều / Thì mình cũng buồn ngủ" (02:26–02:28) · "Thì mình thấy là tin nhắn của mình bị miss / Buổi sáng có người giao việc cho mình" (02:32–02:33) | Có lỡ một việc được giao trong chat, nhưng lúc đó Thu đang ngủ; chưa biết tin có bị lẫn giữa nhiều tin hay không | Pain A (bỏ sót vì tin bị lẫn): **chưa rõ** |
+| Trương Anh Đức (phỏng vấn Thu) | "900 mấy tin nhắn / Thì mình cũng không dám đọc / Tại vì / Mở ra / Mình cũng chả hiểu gì" (05:14–05:18) | Khi quá nhiều tin, user không cố đọc lại mà bỏ hẳn | Pain B: **ủng hộ**. Trái với giả định trong Situation & Job là user sẽ kéo lên đọc lại |
+| Nguyễn Hoàng Trung (phỏng vấn Nhài) | "em nhận ra nó bằng cách phải đọc kỹ những cái tin nhắn đấy và em nghĩ là những cái đấy khiến em khá mất thời gian khi phải sàng lọc như thế" (02:16) | Tin cần biết là thông báo chung, không tag riêng, nên phải đọc kỹ từng tin để lọc | Pain B: **ủng hộ**. `@tag` không đủ (workaround không đủ: ủng hộ) |
+| Nguyễn Hoàng Trung (phỏng vấn Nhài) | "Ví dụ như tối nay các anh tầm 11 giờ các anh mới post cái thông báo đấy thì lúc ấy em đã đi ngủ rồi chẳng hạn, thế mai em mới check thì mới biết là cái lịch mà em cần phải tham gia ấy nó đã bị miss đi rồi." (03:12) | Có lỡ lịch, nhưng nguyên nhân gắn với giờ đăng muộn và kênh gốc Outlook, chưa chắc do tin bị trôi trong chat | Pain A: **chưa rõ** |
+
+### Bảng tổng hợp theo chủ đề
+
 | | Hưng (2A202603366) | Thu (2A202604096) | Nhài (2A202603826) |
 |---|---|---|---|
 | Situation | Gặp nhiều tin chưa đọc "ngày nào", vì ở quá nhiều nhóm (00:24) | Sáng hôm phỏng vấn, học xong, ~2 tiếng không xem → 50 mấy tin trong nhóm khóa học (01:20–01:29) | Nhóm học chương trình AI Thực Chiến trên Zalo; các bạn hỏi đáp quá nhiều khiến bị miss tin và "không control được cái nội dung trước đấy" (01:01–01:35) — mô tả chung, chưa có mốc ngày/số tin cụ thể |
@@ -258,39 +271,58 @@ Chúng tôi cần nói chuyện với người đã **mở một nhóm chat họ
 
 ---
 
-## 5. Reflection (Chặng 4 — mỗi thành viên tự viết sau khi nghe lại bản ghi)
+## 5. Reflection (mỗi thành viên tự viết sau khi nghe lại bản ghi)
 
 ### Nguyễn Huy Hoàng — 2A202603366
 
-1. **Câu hỏi nào đã giúp user kể một tình huống cụ thể?**
-   Câu mở đầu ở [00:16–00:24] về trải nghiệm mở nhóm chat nhiều tin chưa đọc trong 7 ngày qua (kết hợp với ý hỏi về tag ở [01:54–02:02]). Nó hiệu quả vì gắn với khung thời gian gần (7 ngày) và bối cảnh quen thuộc của sinh viên (nhóm lớp/nhóm học tập), giúp Hưng nói thật về tần suất ("ngày nào cũng gặp phải") và trạng thái lúng túng khi chọn nhóm.
-2. **Chỗ nào mình cần làm tốt hơn ở lần phỏng vấn thật?**
-   Khi Hưng nói "ngày nào mình cũng gặp phải" ([00:24]) hoặc "nhiều lần mình bị miss tin nhắn hoặc là thông báo quan trọng" ([00:35]), mình nên chốt ngay vào một lần gần nhất (hôm qua hoặc lần gần nhất bị miss) để hỏi cụ thể nhóm nào, chuyện gì xảy ra, và hậu quả thực tế ra sao—thay vì đi tiếp sang các câu hỏi khái quát. Ngoài ra, ở cuối buổi cần xin số điện thoại/Zalo và làm rõ phạm vi bảo mật của bản ghi âm.
-3. **Sau khi phỏng vấn, nhóm đã sửa Conversation Guide ở đâu và vì sao?**
-   - Luôn kéo người được phỏng vấn về một sự kiện/lần cụ thể thay vì nói chung chung: Vì cả buổi mới dừng ở mức mô tả thói quen ("thường", "ngày nào", "nhiều lần") nên chưa có câu chuyện cụ thể và chưa rõ hậu quả thực sự của việc bỏ sót tin quan trọng.
-   - Khai thác sâu nhánh "nhiều nhóm chat — không biết mở nhóm nào" và xin thông tin liên lạc đầy đủ ở cuối: Đây là tín hiệu nổi bật nhất của Hưng ([00:24], [02:46]) và cũng là điều kiện thực tế để giữ liên lạc cho buổi phỏng vấn 15 phút tiếp theo.
+1. **Qua cuộc phỏng vấn, mình nhìn ra điều gì mới về người dùng hoặc về giả thuyết?**
+
+Giả định ban đầu thiên về việc người dùng gặp khó khi đọc tin trong một nhóm chat, nhưng qua buổi phỏng vấn xuất hiện một nhánh vấn đề rất rõ: người dùng có quá nhiều nhóm (nhất là nhóm bài lab cá nhân, build phase trong 7 ngày qua) nên lúng túng không biết mở nhóm nào trước và cảm thấy khó hạn chế việc lỡ tin. Ngoài ra, việc Hưng chưa kể ra một lần cụ thể hay hậu quả rõ ràng cho thấy Pain A về hậu quả bỏ sót hiện vẫn còn mơ hồ, cần kiểm chứng thêm bằng tình huống thực tế.
+2. **Câu hỏi nào đã giúp người dùng kể một tình huống cụ thể? Chỗ nào mình đã dẫn dắt hoặc bỏ lỡ tín hiệu?**
+   - *Câu hỏi mở được câu chuyện:*
+     Câu mở đầu ở [00:16–00:24] về trải nghiệm mở nhóm chat nhiều tin chưa đọc trong 7 ngày qua (kết hợp với ý hỏi về tag ở [01:54–02:02]). Nó hiệu quả vì gắn với khung thời gian gần (7 ngày) và bối cảnh quen thuộc của sinh viên (nhóm lớp/nhóm học tập), giúp Hưng nói thật về tần suất ("ngày nào cũng gặp phải") và trạng thái lúng túng khi chọn nhóm.
+   - *Chỗ dẫn dắt / bỏ lỡ tín hiệu:*
+     Khi Hưng nói "ngày nào mình cũng gặp phải" ([00:24]) hoặc "nhiều lần mình bị miss tin nhắn hoặc là thông báo quan trọng" ([00:35]), mình nên chốt ngay vào một lần gần nhất (hôm qua hoặc lần gần nhất bị miss) để hỏi cụ thể nhóm nào, chuyện gì xảy ra, và hậu quả thực tế ra sao—thay vì đi tiếp sang các câu hỏi khái quát. Ngoài ra, ở cuối buổi cần xin số điện thoại/Zalo và làm rõ phạm vi bảo mật của bản ghi âm.
+3. **Nếu phỏng vấn lại, mình sẽ đổi gì: hỏi ai, hỏi gì?**
+   - *Hỏi ai:* 
+   Vẫn giữ nhóm đối tượng sinh viên tham gia nhiều nhóm lớp/nhóm học tập/dự án (lab, build phase), nhưng ưu tiên những người vừa gặp tình huống trôi tin hoặc lỡ thông báo quan trọng trong 1–2 ngày gần đây để dễ neo vào sự kiện cụ thể, đồng thời có thể phỏng vấn lại Hưng (theo lịch hẹn 15 phút tuần sau) để làm rõ chi tiết và hậu quả.
+   - *Hỏi gì:*
+     - Luôn kéo người được phỏng vấn về một sự kiện/lần cụ thể thay vì nói chung chung: Vì cả buổi mới dừng ở mức mô tả thói quen ("thường", "ngày nào", "nhiều lần") nên chưa có câu chuyện cụ thể và chưa rõ hậu quả thực sự của việc bỏ sót tin quan trọng.
+     - Khai thác sâu nhánh "nhiều nhóm chat — không biết mở nhóm nào" và xin thông tin liên lạc đầy đủ ở cuối: Đây là tín hiệu nổi bật nhất của Hưng ([00:24], [02:46]) và cũng là điều kiện thực tế để giữ liên lạc cho buổi phỏng vấn 15 phút tiếp theo.
 
 ### Trương Anh Đức — 2A202604096
 
-1. **Câu hỏi nào đã giúp user kể một tình huống cụ thể?**
-   Story opener "kể cho mình nghe về lần gần nhất mà bạn mở cái nhóm chat và thấy rất nhiều tin chưa đọc" ([01:09–01:14]): Thu kể ngay lần sáng nay vừa học xong, khoảng 2 tiếng không xem, 50 mấy tin, phải lướt lên đọc từ đầu. Câu hỏi về lần biết muộn một việc / deadline nằm trong nhóm chat ([02:04–02:22]) cũng mở ra được một sự kiện có hậu quả: bị lỡ việc được giao buổi sáng, timeline chậm, báo cáo thiếu thông tin ([02:25–02:56]).
-2. **Chỗ nào mình cần làm tốt hơn ở lần phỏng vấn thật?**
-   Có hai chỗ mình dẫn dắt: gợi ý sẵn hậu quả "bị phạt hay là" ([02:45]) và đoán hộ hành vi "tích một phát đánh dấu đã đọc hết đúng không" ([05:19]). Mình cũng bỏ lỡ tín hiệu quan trọng nhất: sau khi Thu kể lần bị lỡ việc, mình không hỏi tin đó có tag Thu không và Thu phát hiện ra thế nào — nên chưa biết pain nằm ở việc tin bị lẫn trong chat hay chỉ vì không mở điện thoại. Câu hỏi tần suất ([04:14]) bắt Thu ước lượng nên câu trả lời chung chung; lẽ ra nên hỏi "lần gần nhất trước đó là khi nào?". Cuối buổi mình cũng chưa xin được số điện thoại / Zalo.
-3. **Sau khi phỏng vấn, nhóm đã sửa Conversation Guide ở đâu và vì sao?**
-   - Big 3 Questions #2: thêm câu đào tiếp sau khi user kể một lần bị lỡ (tin ở đâu, có tag không, phát hiện thế nào, ai bị ảnh hưởng), vì ở [02:56] mình dừng lại nên Pain A vẫn chưa kiểm chứng được.
-   - Probe bank: thay câu ước lượng tần suất bằng "lần gần nhất trước đó"; khi user nói không đọc thì hỏi "lần đó bạn đã làm gì?"; khi hỏi hậu quả không gợi ý đáp án — vì ba chỗ [02:45], [04:14], [05:19] đều làm câu trả lời bị chung chung hoặc bị mình nói hộ.
+1. **Qua cuộc phỏng vấn, mình nhìn ra điều gì mới về người dùng hoặc về giả thuyết?**
+   Việc bị lỡ thông tin không chỉ nằm ở việc tin nhắn bị chìm trong nhóm chat mà còn phụ thuộc lớn vào thời điểm người dùng mở điện thoại/xem tin và có bị tag hay không. Thực tế ở tình huống của Thu cho thấy khi bỏ lỡ việc được giao buổi sáng, hậu quả đã xảy ra (timeline chậm, báo cáo thiếu thông tin), nhưng do thiếu câu hỏi về tag và cách phát hiện nên chưa kết luận được nguyên nhân gốc nằm ở đâu.
+2. **Câu hỏi nào đã giúp người dùng kể một tình huống cụ thể? Chỗ nào mình đã dẫn dắt hoặc bỏ lỡ tín hiệu?**
+   - *Câu hỏi mở được câu chuyện:*
+     Story opener "kể cho mình nghe về lần gần nhất mà bạn mở cái nhóm chat và thấy rất nhiều tin chưa đọc" ([01:09–01:14]): Thu kể ngay lần sáng nay vừa học xong, khoảng 2 tiếng không xem, 50 mấy tin, phải lướt lên đọc từ đầu. Câu hỏi về lần biết muộn một việc / deadline nằm trong nhóm chat ([02:04–02:22]) cũng mở ra được một sự kiện có hậu quả: bị lỡ việc được giao buổi sáng, timeline chậm, báo cáo thiếu thông tin ([02:25–02:56]).
+   - *Chỗ dẫn dắt / bỏ lỡ tín hiệu:*
+     Có hai chỗ mình dẫn dắt: gợi ý sẵn hậu quả "bị phạt hay là" ([02:45]) và đoán hộ hành vi "tích một phát đánh dấu đã đọc hết đúng không" ([05:19]). Mình cũng bỏ lỡ tín hiệu quan trọng nhất: sau khi Thu kể lần bị lỡ việc, mình không hỏi tin đó có tag Thu không và Thu phát hiện ra thế nào — nên chưa biết pain nằm ở việc tin bị lẫn trong chat hay chỉ vì không mở điện thoại. Câu hỏi tần suất ([04:14]) bắt Thu ước lượng nên câu trả lời chung chung; lẽ ra nên hỏi "lần gần nhất trước đó là khi nào?". Cuối buổi mình cũng chưa xin được số điện thoại / Zalo.
+3. **Nếu phỏng vấn lại, mình sẽ đổi gì: hỏi ai, hỏi gì?**
+   - *Hỏi ai:* 
+   Tiếp tục phỏng vấn sinh viên/người làm việc nhóm thường xuyên nhận giao việc hoặc deadline qua nhóm chat, đặc biệt những người có lịch học/lịch làm ngắt quãng trong ngày (như vừa học xong 1–2 tiếng mới mở máy) để kiểm chứng sâu hơn cách họ phát hiện tin liên quan đến mình và hậu quả khi lỡ thông tin.
+   - *Hỏi gì:*
+     - Big 3 Questions #2: thêm câu đào tiếp sau khi user kể một lần bị lỡ (tin ở đâu, có tag không, phát hiện thế nào, ai bị ảnh hưởng), vì ở [02:56] mình dừng lại nên Pain A vẫn chưa kiểm chứng được.
+     - Probe bank: thay câu ước lượng tần suất bằng "lần gần nhất trước đó"; khi user nói không đọc thì hỏi "lần đó bạn đã làm gì?"; khi hỏi hậu quả không gợi ý đáp án — vì ba chỗ [02:45], [04:14], [05:19] đều làm câu trả lời bị chung chung hoặc bị mình nói hộ.
 
 ### Nguyễn Hoàng Trung — 2A202603826
 
-1. **Câu hỏi nào đã giúp user kể một tình huống cụ thể?**
-   Câu hỏi Big 3 #2 ở [02:30–02:44] về lần biết muộn một việc, câu hỏi hoặc hạn nộp vì nó nằm trong nhóm chat đã mở ra được tình huống rõ nhất trong buổi: Nhài chưa kịp check Outlook khi hạn quá gắt, các anh lab coach nhắc lại trên nhóm Zalo lúc ~11h đêm khi Nhài đã đi ngủ, hôm sau check mới biết lịch cần tham gia đã bị lỡ ([02:44–03:30]). Ngoài ra, câu kết mở ở [04:30–04:39] giúp Nhài tự đúc kết rất thẳng nỗi đau cốt lõi: tin không dành cho mình và tin ảnh hưởng quyền lợi bị "đảo lộn nhau", khiến việc tìm thông tin cần biết rất mất thời gian ([04:39–05:17]).
-2. **Chỗ nào mình cần làm tốt hơn ở lần phỏng vấn thật?**
-   - **Mở đầu, consent & sàng lọc ([00:00–00:15]):** Trong bản ghi bị thiếu lời mở đầu và lời xác nhận đồng ý ghi âm; mình cũng nhắc sẵn tên nền tảng "Zalo" ngay câu đầu và quên hỏi tiếp "Khoảng bao nhiêu tin?" sau khi Nhài trả lời "Có".
-   - **Không neo vào một sự kiện cụ thể ([01:01–02:02], [03:54–04:00]):** Khi Nhài trả lời bằng "ví dụ như… cũng có những khoảng thời gian…", mình không kéo về một ngày/nhóm/số tin cụ thể mà lại hỏi tiếp bằng cụm "bình thường thì…" ([01:36], [01:55]), và sau đó hỏi tần suất bằng câu có/không "có hay gặp chuyện tương tự xảy ra như vậy không?" ([03:54]) nên dữ liệu phần lớn vẫn ở mức mô tả chung.
-   - **Bỏ lỡ tín hiệu quan trọng ở [03:30] & thiếu thông tin cuối buổi ([04:12], [05:17–05:32]):** Ngay sau khi Nhài kể bị lỡ lịch tham gia, mình chuyển thẳng sang hỏi có thay đổi cách theo dõi không mà chưa hỏi **hậu quả** ("Chuyện đó dẫn tới điều gì?"), chưa xác nhận lại sự kiện thật hôm nào (vì Nhài còn dùng từ "ví dụ / chẳng hạn"), và chưa hỏi tin trên Zalo lúc đó có bị trôi lẫn nhiều chat không. Ở Big 3 #3 mình cũng bỏ sót câu xử lý hạn nộp trong chat, và cuối buổi sau khi Nhài đồng ý cho liên lạc thì trong bản ghi mới hỏi tên ("Nhài"), chưa ghi lại SĐT/Zalo.
-3. **Sau khi phỏng vấn, nhóm đã sửa Conversation Guide ở đâu và vì sao?**
-   - **Story opener & Big 3 #1:** Bỏ cách hỏi "bình thường thì…", bổ sung quy tắc anchor ngay khi user mở đầu bằng "ví dụ như…" — vì ở [01:01–02:02] việc hỏi theo thói quen chung khiến mình không thu được bối cảnh, thời điểm và số tin của một lần cụ thể.
-   - **Big 3 #2, Lời mở đầu & Kết thúc:** Bắt buộc hỏi hậu quả, xác nhận sự kiện thật và kiểm tra vai trò đa kênh (Outlook/email/LMS vs chat, đăng đêm muộn hay bị trôi) ngay sau khi user kể một lần bị lỡ — vì ở [02:44–03:36] mình bỏ qua bước này nên Pain A vẫn chưa kiểm chứng được; đồng thời chốt quy trình đọc lời mở đầu + xác nhận consent ngay đầu bản ghi và lấy SĐT/Zalo ngay sau khi user đồng ý liên lạc.
+1. **Qua cuộc phỏng vấn, mình nhìn ra điều gì mới về người dùng hoặc về giả thuyết?**
+   Nỗi đau của người dùng không chỉ là nhiều tin chưa đọc mà còn là việc thông tin không liên quan đến mình và thông tin ảnh hưởng trực tiếp tới quyền lợi/lịch trình bị trộn lẫn nhau, khiến việc lọc thông tin cần thiết tốn thời gian. Bên cạnh đó, các kênh thông báo như email/Outlook và chat nhóm (như Zalo) tương tác với nhau — khi thông báo quan trọng hoặc nhắc lịch đến muộn hoặc trôi khỏi tầm nhìn đúng lúc người dùng bận/đã nghỉ, người dùng rất dễ bị lỡ lịch mà không kịp xử lý.
+2. **Câu hỏi nào đã giúp người dùng kể một tình huống cụ thể? Chỗ nào mình đã dẫn dắt hoặc bỏ lỡ tín hiệu?**
+   - *Câu hỏi mở được câu chuyện:*
+     Câu hỏi Big 3 #2 ở [02:30–02:44] về lần biết muộn một việc, câu hỏi hoặc hạn nộp vì nó nằm trong nhóm chat đã mở ra được tình huống rõ nhất trong buổi: Nhài chưa kịp check Outlook khi hạn quá gắt, các anh lab coach nhắc lại trên nhóm Zalo lúc ~11h đêm khi Nhài đã đi ngủ, hôm sau check mới biết lịch cần tham gia đã bị lỡ ([02:44–03:30]). Ngoài ra, câu kết mở ở [04:30–04:39] giúp Nhài tự đúc kết rất thẳng nỗi đau cốt lõi: tin không dành cho mình và tin ảnh hưởng quyền lợi bị "đảo lộn nhau", khiến việc tìm thông tin cần biết rất mất thời gian ([04:39–05:17]).
+   - *Chỗ dẫn dắt / bỏ lỡ tín hiệu:*
+     - **Mở đầu, consent & sàng lọc ([00:00–00:15]):** Trong bản ghi bị thiếu lời mở đầu và lời xác nhận đồng ý ghi âm; mình cũng nhắc sẵn tên nền tảng "Zalo" ngay câu đầu và quên hỏi tiếp "Khoảng bao nhiêu tin?" sau khi Nhài trả lời "Có".
+     - **Không neo vào một sự kiện cụ thể ([01:01–02:02], [03:54–04:00]):** Khi Nhài trả lời bằng "ví dụ như… cũng có những khoảng thời gian…", mình không kéo về một ngày/nhóm/số tin cụ thể mà lại hỏi tiếp bằng cụm "bình thường thì…" ([01:36], [01:55]), và sau đó hỏi tần suất bằng câu có/không "có hay gặp chuyện tương tự xảy ra như vậy không?" ([03:54]) nên dữ liệu phần lớn vẫn ở mức mô tả chung.
+     - **Bỏ lỡ tín hiệu quan trọng ở [03:30] & thiếu thông tin cuối buổi ([04:12], [05:17–05:32]):** Ngay sau khi Nhài kể bị lỡ lịch tham gia, mình chuyển thẳng sang hỏi có thay đổi cách theo dõi không mà chưa hỏi **hậu quả** ("Chuyện đó dẫn tới điều gì?"), chưa xác nhận lại sự kiện thật hôm nào (vì Nhài còn dùng từ "ví dụ / chẳng hạn"), và chưa hỏi tin trên Zalo lúc đó có bị trôi lẫn nhiều chat không. Ở Big 3 #3 mình cũng bỏ sót câu xử lý hạn nộp trong chat, và cuối buổi sau khi Nhài đồng ý cho liên lạc thì trong bản ghi mới hỏi tên ("Nhài"), chưa ghi lại SĐT/Zalo.
+3. **Nếu phỏng vấn lại, mình sẽ đổi gì: hỏi ai, hỏi gì?**
+   - *Hỏi ai:* 
+   Phỏng vấn sinh viên/người tham gia lab hoặc dự án có sử dụng song song nhiều kênh (nhóm chat như Zalo cùng email/Outlook/LMS) và có deadline hoặc lịch tham gia gắt, ưu tiên người vừa trải qua một lần trễ hạn hoặc lỡ lịch gần đây để dễ đào sâu chuỗi sự kiện và hậu quả thực tế.
+   - *Hỏi gì:*
+     - **Story opener & Big 3 #1:** Bỏ cách hỏi "bình thường thì…", bổ sung quy tắc anchor ngay khi user mở đầu bằng "ví dụ như…" — vì ở [01:01–02:02] việc hỏi theo thói quen chung khiến mình không thu được bối cảnh, thời điểm và số tin của một lần cụ thể.
+     - **Big 3 #2, Lời mở đầu & Kết thúc:** Bắt buộc hỏi hậu quả, xác nhận sự kiện thật và kiểm tra vai trò đa kênh (Outlook/email/LMS vs chat, đăng đêm muộn hay bị trôi) ngay sau khi user kể một lần bị lỡ — vì ở [02:44–03:36] mình bỏ qua bước này nên Pain A vẫn chưa kiểm chứng được; đồng thời chốt quy trình đọc lời mở đầu + xác nhận consent ngay đầu bản ghi và lấy SĐT/Zalo ngay sau khi user đồng ý liên lạc.
 
 ---
 
@@ -300,7 +332,8 @@ Chúng tôi cần nói chuyện với người đã **mở một nhóm chat họ
 |---|---|---|---|---|
 | 1 | Nguyễn Huy Hoàng (Claude — Anthropic) | Gợi ý cấu trúc chuỗi Solution → Evidence, bảng actor, hai pain cạnh tranh, Evidence Map, Solution Parking Lot — **sau** 15 phút mỗi người tự suy luận | Bản nháp đầu đưa ra quá nhiều nhánh (4 actor, 5 pain P1–P5) cho 3 cuộc phỏng vấn; chưa chọn được hướng để điều tra | Rút về 1 actor chính (sinh viên quay lại nhóm chat) và 2 pain cạnh tranh A/B; chọn A để điều tra trước, có ghi lý do |
 | 2 | Nguyễn Huy Hoàng (Claude) | Gợi ý cách diễn đạt câu hỏi, rà soát câu dẫn dắt, lời mở đầu, kịch bản phỏng vấn 15 phút | Kịch bản sàng lọc có câu có/không "Lúc đó bạn có kéo lên đọc lại không?" — khi phỏng vấn, câu tương tự (00:40) khiến Hưng trả lời chung chung "Thường thì…". Guide chỉ nghĩ tới một nhóm chat, bỏ sót tình huống có quá nhiều nhóm (00:24) | Bỏ câu có/không, vào thẳng story opener; thêm câu hỏi "mở nhóm nào trước, vì sao?" (đánh dấu [v2]) |
-| 3 | Nguyễn Huy Hoàng (Whisper medium, chạy trên máy) | Bóc băng tự động bản ghi 2A202603366 thành chữ có mốc thời gian | Bản chữ sai nhiều từ tiếng Việt (ví dụ "ghi âm" → "nghiêm", "vì mình" → "chức vợp", "build phase" → "bill pay", "đột xuất" → "đồ suất") | Interviewer tự nghe lại toàn bộ bản ghi và sửa bản chữ trước khi dùng làm quote |
+| 3 | Nguyễn Huy Hoàng (Whisper medium, chạy trên máy) | Bóc băng tự động bản ghi 2A202603366 thành chữ có mốc thời gian | Bản chữ sai nhiều từ tiếng Việt (ví dụ "ghi âm" → "nghiêm", "vì mình" → "chức vợp", "build phase" → "bill pay", "đột xuất" → "đồ suất") | Interviewer tự nghe lại toàn bộ bản ghi và sửa bản chữ trước khi dùng làm quote; Claude chỉ thêm nhãn người nói (Hoàng / Hưng) theo nội dung từng lượt, không sửa lời → `interview/2A202603366-transcript.md` |
+| 4 | Nguyễn Huy Hoàng (Claude — Anthropic) | Dựng "Bảng gom insight" theo đúng mẫu đề (6 dòng, quote lấy nguyên văn từ 3 transcript, đã đối chiếu mốc thời gian); nháp cột "Nhóm hiểu" và cột kết luận giả thuyết; sắp lại khung Reflection theo 3 câu hỏi mới, chuyển nguyên văn các câu trả lời cũ vào đúng ô — không viết thêm nội dung reflection | Cột "Nhóm hiểu" là diễn giải của AI, chưa qua thảo luận nhóm | ‹Nhóm rà lại cột "Nhóm hiểu" và kết luận — ghi rõ khi làm xong› |
 | 3 | Trương Anh Đức (Whisper large-v3, chạy trên máy) | Bóc băng tự động bản ghi 2A202604096 thành chữ có mốc thời gian | Sai một số từ tiếng Việt (ví dụ "Zalo" → "gia lô", "miss" → "mít", "hạn nộp" → "hạt nộp"); không tự tách người nói; lặp một câu ở 02:30 | ‹Đức tự nghe lại bản ghi, đối chiếu và sửa transcript — ghi rõ khi làm xong› |
 | 3–4 | Trương Anh Đức (Claude — Anthropic) | Chia lượt người nói trong transcript; nháp phần Ghi chép, Diễn giải, Practice Note trong `2A202604096-notes.md`; nháp Practice Reflection và các dòng "Thay đổi sau phỏng vấn" từ bản ghi của Đức | Ghi nhầm mã người tham gia là P1; một số chỗ dựa trên chữ bóc băng chưa rõ ("Hai chút lần", mục lưu tin trong Zalo) | Đức sửa mã người tham gia thành P3; ‹tự nghe lại và chỉnh nội dung notes / reflection theo đúng ý mình — ghi rõ khi làm xong› |
 | 4 | Trương Anh Đức (Claude — Anthropic) | Sắp lại README theo 6 mục yêu cầu; nháp mục 4 Insight Summary (bảng gom, 3 insight kèm quote, kết luận giả thuyết, ẩn số) từ notes của Hoàng và Đức | Chưa có dữ liệu của Trung; quote của Thu lấy từ bản bóc băng tự động chưa được nghe lại | Đã bổ sung buổi của Trung (2A202603826); ‹nhóm cùng rà lại insight và kết luận giả thuyết — ghi rõ khi làm xong› |
