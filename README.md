@@ -314,5 +314,3 @@ Chúng tôi cần nói chuyện với người đã **mở một nhóm chat họ
 Mỗi thành viên có:
 - `interview/<MHV>-notes.md` — Interview Record của lượt mình làm interviewer (ví dụ: [interview/2A202603366-notes.md](interview/2A202603366-notes.md); mẫu: [interview/_mau-notes.md](interview/_mau-notes.md))
 - `interview/<MHV>-recording.m4a` *(hoặc .mp3 / .mp4)*, hoặc `interview/<MHV>-recording-link.md` chứa link **chỉ chia sẻ với giảng viên / TA**, không để công khai.
-
-Kịch bản phỏng vấn dùng chung: [interview/kich-ban.md](interview/kich-ban.md)
