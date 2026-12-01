@@ -96,7 +96,9 @@ Tình huống bắt đầu: vừa tan học / tan làm / ngủ dậy, mở đi�
 | 6 | Lớp trưởng gửi bản điểm tin cuối ngày | Không AI |
 ---
 
-## Chặng 2 — Conversation Guide 
+## Chặng 2 — Conversation Guide (phiên bản cuối, đã sửa ở Chặng 4)
+
+> Chỗ sửa sau phỏng vấn đánh dấu **[v2]**, lý do ở bảng "Thay đổi sau phỏng vấn". ‹Thêm thay đổi từ cuộc phỏng vấn của Đức và Trung.›
 
 ### Big 3
 
@@ -110,22 +112,26 @@ Tình huống bắt đầu: vừa tan học / tan làm / ngủ dậy, mở đi�
 
 Chúng tôi cần nói chuyện với người đã **mở một nhóm chat học tập hoặc công việc có rất nhiều tin chưa đọc (khoảng 50 tin trở lên) và phải kéo lên đọc lại** trong vòng **7** ngày gần đây.
 
-**Recruitment check:** "Trong 7 ngày qua, bạn có lần nào mở một nhóm chat lớp hoặc nhóm làm việc mà thấy rất nhiều tin chưa đọc không? Khoảng bao nhiêu tin?" — chỉ dùng để tuyển đúng người, không tính là evidence chính.
+**Recruitment check:** "Trong 7 ngày qua, bạn có lần nào mở một nhóm chat lớp hoặc nhóm làm việc mà thấy rất nhiều tin chưa đọc không? Khoảng bao nhiêu tin?" — chỉ dùng để tuyển đúng người, không tính là evidence chính. **[v2]** Họ trả lời "có" là chuyển **ngay** sang story opener; không hỏi thêm câu có/không kiểu "bạn có kéo lên đọc lại không?".
 
 ### Lời mở đầu
 
-"Mình đang tìm hiểu cách mọi người theo dõi các nhóm chat đông người trong học tập và công việc. Không có câu trả lời đúng hay sai, mình cũng không giới thiệu sản phẩm nào cả — mình chỉ muốn nghe về những lần cụ thể đã xảy ra với bạn. Mình xin phép ghi âm để nghe lại, bản ghi chỉ dùng cho bài học và không chia sẻ công khai. Bạn đồng ý không?"
+"Mình đang tìm hiểu cách mọi người theo dõi các nhóm chat đông người trong học tập và công việc. Không có câu trả lời đúng hay sai, mình cũng không giới thiệu sản phẩm nào cả — mình chỉ muốn nghe về những lần cụ thể đã xảy ra với bạn. Mình xin phép ghi âm để nghe lại, bản ghi chỉ dùng cho bài học, chỉ giảng viên và trợ giảng nghe, không chia sẻ công khai. Bạn đồng ý không?"
+
+**[v2]** Sau khi bấm ghi, hỏi lại: "Mình đã bắt đầu ghi âm, bạn xác nhận đồng ý cho ghi âm để phục vụ bài học nhé?" — chờ họ nói "đồng ý" thành lời.
 
 ### Story opener
 
 "Kể mình nghe về **lần gần nhất** bạn mở một nhóm chat và thấy rất nhiều tin chưa đọc?"
 
+**[v2]** Nếu họ nói đang ở nhiều nhóm cùng lúc: "Lần gần nhất bạn mở điện thoại thấy nhiều nhóm cùng có tin chưa đọc, bạn mở nhóm nào trước? Vì sao?"
+
 ### Big 3 Questions
 
 | Điều cần học | Câu hỏi sẽ dùng |
 |---|---|
-| 1. User thực sự đã làm gì | "Lúc mở nhóm ra, bạn làm gì đầu tiên? Rồi sao nữa?" · "Bạn đọc tới đâu thì dừng, vì sao dừng ở đó?" · "Lần đó mất khoảng bao lâu?" |
-| 2. Đã từng bỏ sót, hậu quả | "Có lần nào bạn biết muộn một việc, một câu hỏi hay một hạn nộp vì nó nằm trong nhóm chat không? Kể lần gần nhất." · "Bạn phát hiện ra bằng cách nào? Chuyện đó dẫn tới điều gì?" |
+| 1. User thực sự đã làm gì | "Lúc mở nhóm ra, bạn làm gì đầu tiên? Rồi sao nữa?" · "Bạn đọc tới đâu thì dừng, vì sao dừng ở đó?" · **[v2]** "Lần đó bạn đã làm gì để tìm lại những gì mình lỡ? Mất bao lâu?" |
+| 2. Đã từng bỏ sót, hậu quả | "Có lần nào bạn biết muộn một việc, một câu hỏi hay một hạn nộp vì nó nằm trong nhóm chat không? Kể lần gần nhất." · "Bạn phát hiện ra bằng cách nào? Chuyện đó dẫn tới điều gì?" · **[v2] Bắt buộc hỏi** ngay khi user tự nhắc "bị miss / bị lỡ": "Kể mình nghe lần gần nhất bạn bị lỡ một thông báo quan trọng. Chuyện đó dẫn tới điều gì?" · **[v2]** "Lần gần nhất bạn bị tag mà chưa đọc kịp, sau đó chuyện gì xảy ra?" |
 | 3. Workaround | "Lần gần nhất thấy có hạn nộp trong chat, bạn đã làm gì với thông tin đó?" · "Khi cần tìm lại một tin hay file cũ trong nhóm, lần gần nhất bạn làm thế nào?" |
 
 ### Probe bank (chỉ dùng khi cần đào sâu)
@@ -149,7 +155,7 @@ Chúng tôi cần nói chuyện với người đã **mở một nhóm chat họ
 ### Kết thúc
 
 - "Có điều gì về chuyện theo dõi nhóm chat mà mình chưa hỏi nhưng bạn nghĩ mình nên biết?"
-- "Tuần sau nhóm mình có thể nhờ bạn khoảng 15 phút nữa, mình xin cách liên lạc được không?" *(ghi vào `interview/<MHV>-notes.md` — cần cho lab ngày 19)*
+- **[v2]** "Tuần sau nhóm mình có thể nhờ bạn khoảng 15 phút nữa. Mình xin **số điện thoại hoặc Zalo** của bạn được không?" *(ghi vào `interview/<MHV>-notes.md` — cần cho lab ngày 19)*
 
 **Tự rà soát (Chặng 2)**
 - [x] Không câu nào làm lộ solution (không có AI, tóm tắt, tính năng, "nếu có…")
@@ -157,15 +163,22 @@ Chúng tôi cần nói chuyện với người đã **mở một nhóm chat họ
 - [x] Story opener neo vào "lần gần nhất"
 - [x] Ba câu hỏi chính nối với Big 3
 - [x] Có câu hỏi có thể làm giả thuyết yếu đi (Big 3 #2)
-- [ ] Interviewee đã qua recruitment check
+- [x] Interviewee đã qua recruitment check (2A202603366: Nguyễn Việt Hưng)
 - [ ] Mỗi thành viên biết mình phỏng vấn ai
 
 ### Thay đổi sau phỏng vấn (Chặng 4)
 
 | Câu cũ | Câu mới | Vì sao (dẫn chứng từ bản ghi: phút, chuyện gì xảy ra) |
 |---|---|---|
-| ‹…› | ‹…› | ‹…› |
-| ‹…› | ‹…› | ‹…› |
+| Hỏi câu có/không sau sàng lọc: "Những lúc bạn miss tin nhắn thì bạn có kéo lên để đọc lại không?" | Bỏ câu này; vào thẳng story opener "lần gần nhất…" (Tiêu chí tuyển người) | 2A202603366, 00:40–00:53: câu hỏi chung, có/không → Hưng trả lời "Thường thì…", không ra được một lần cụ thể nào |
+| *(không có)* — để tuỳ interviewer đào sâu | Bắt buộc hỏi "Kể lần gần nhất bạn bị lỡ một thông báo quan trọng. Chuyện đó dẫn tới điều gì?" khi user tự nhắc bị lỡ (Big 3 Questions #2) | 2A202603366, 00:35: Hưng nói "khá là nhiều lần" bị lỡ thông báo quan trọng nhưng không được hỏi tiếp → cả cuộc không có dữ kiện về hậu quả, Big 3 #2 bỏ trống |
+| "Bạn mất khoảng bao lâu để lọc lại được những tin nhắn quan trọng?" | "Lần đó bạn đã làm gì để tìm lại những gì mình lỡ? Mất bao lâu?" (Big 3 Questions #1) | 2A202603366, 01:17: câu cũ mặc định user có "lọc tin quan trọng" → dẫn dắt |
+| *(không có)* | "Lần gần nhất bạn bị tag mà chưa đọc kịp, sau đó chuyện gì xảy ra?" (Big 3 Questions #2) | 2A202603366, 02:02: Hưng thấy bị tag nhưng chưa đọc lại — tín hiệu không được đào |
+| *(không có)* — guide chỉ nói về một nhóm | Thêm câu về nhiều nhóm: "mở nhóm nào trước, vì sao?" (Story opener) | 2A202603366, 00:24: khó khăn đầu tiên Hưng nêu là quá nhiều nhóm, không biết mở nhóm nào — nhánh pain mới chưa có trong guide |
+| "Mình ghi âm cuộc hội thoại này nha" → "Mình ghi âm để thực hiện một bài lab" (lúc phỏng vấn) | Lời mở đầu nói rõ phạm vi bản ghi + hỏi xác nhận đồng ý trong bản ghi (Lời mở đầu) | 2A202603366, 00:07–00:16: Hưng phải hỏi lại "Bạn muốn ghi âm làm gì nhỉ?"; consent chỉ là "Ok ok", chưa nói bản ghi không công khai |
+| "Cho mình xin thông tin tên của bạn" | Xin số điện thoại / Zalo (Kết thúc) | 2A202603366, 03:10–03:25: chỉ xin được tên + mã sinh viên, không có cách liên lạc cho lab ngày 19 |
+| ‹Thay đổi từ cuộc phỏng vấn của Trương Anh Đức› | ‹…› | ‹…› |
+| ‹Thay đổi từ cuộc phỏng vấn của Nguyễn Hoàng Trung› | ‹…› | ‹…› |
 
 ---
 
@@ -174,11 +187,12 @@ Chúng tôi cần nói chuyện với người đã **mở một nhóm chat họ
 ### Nguyễn Huy Hoàng — 2A202603366
 
 1. **Câu hỏi nào đã giúp user kể một tình huống cụ thể?**
-   ‹…›
+   Câu mở đầu ở [00:16–00:24] về trải nghiệm mở nhóm chat nhiều tin chưa đọc trong 7 ngày qua (kết hợp với ý hỏi về tag ở [01:54–02:02]). Nó hiệu quả vì gắn với khung thời gian gần (7 ngày) và bối cảnh quen thuộc của sinh viên (nhóm lớp/nhóm học tập), giúp Hưng nói thật về tần suất ("ngày nào cũng gặp phải") và trạng thái lúng túng khi chọn nhóm.
 2. **Chỗ nào mình cần làm tốt hơn ở lần phỏng vấn thật?**
-   ‹…›
+   Khi Hưng nói "ngày nào mình cũng gặp phải" ([00:24]) hoặc "nhiều lần mình bị miss tin nhắn hoặc là thông báo quan trọng" ([00:35]), mình nên chốt ngay vào một lần gần nhất (hôm qua hoặc lần gần nhất bị miss) để hỏi cụ thể nhóm nào, chuyện gì xảy ra, và hậu quả thực tế ra sao—thay vì đi tiếp sang các câu hỏi khái quát. Ngoài ra, ở cuối buổi cần xin số điện thoại/Zalo và làm rõ phạm vi bảo mật của bản ghi âm.
 3. **Sau khi phỏng vấn, nhóm đã sửa Conversation Guide ở đâu và vì sao?**
-   ‹…›
+   - Luôn kéo người được phỏng vấn về một sự kiện/lần cụ thể thay vì nói chung chung: Vì cả buổi mới dừng ở mức mô tả thói quen ("thường", "ngày nào", "nhiều lần") nên chưa có câu chuyện cụ thể và chưa rõ hậu quả thực sự của việc bỏ sót tin quan trọng.
+   - Khai thác sâu nhánh "nhiều nhóm chat — không biết mở nhóm nào" và xin thông tin liên lạc đầy đủ ở cuối: Đây là tín hiệu nổi bật nhất của Hưng ([00:24], [02:46]) và cũng là điều kiện thực tế để giữ liên lạc cho buổi phỏng vấn 15 phút tiếp theo.
 
 ### Trương Anh Đức — 2A202604096
 
@@ -204,15 +218,11 @@ Chúng tôi cần nói chuyện với người đã **mở một nhóm chat họ
 
 | Chặng | Ai dùng | AI đã giúp gì | Điểm sai / hời hợt | Nhóm đã tự sửa thế nào |
 |---|---|---|---|---|
-| 1 | Nguyễn Huy Hoàng (Claude — Anthropic) | Gợi ý cấu trúc chuỗi Solution → Evidence, bảng actor, hai pain cạnh tranh, Evidence Map, Solution Parking Lot — **sau** 15 phút mỗi người tự suy luận | ‹…› | ‹…› |
-| 2 | Nguyễn Huy Hoàng (Claude) | Gợi ý cách diễn đạt câu hỏi, rà soát câu dẫn dắt, lời mở đầu, kịch bản phỏng vấn 15 phút | ‹…› | ‹…› |
-| ‹…› | ‹Thành viên khác, nếu có dùng› | ‹…› | ‹…› | ‹…› |
-| 3–4 | — | Không dùng AI cho interview data, quote, notes hay reflection | — | — |
-
----|---|---|---|
-| 1 | Claude (Anthropic) gợi ý cấu trúc chuỗi Solution → Evidence, bảng actor, hai pain cạnh tranh, Evidence Map, Solution Parking Lot — **sau** 15 phút nhóm tự suy luận | ‹…› | ‹…› |
-| 2 | Gợi ý cách diễn đạt câu hỏi, rà soát câu dẫn dắt, lời mở đầu | ‹…› | ‹…› |
-| 3–4 | Không dùng AI cho interview data, quote, notes hay reflection | — | — |
+| 1 | Nguyễn Huy Hoàng (Claude — Anthropic) | Gợi ý cấu trúc chuỗi Solution → Evidence, bảng actor, hai pain cạnh tranh, Evidence Map, Solution Parking Lot — **sau** 15 phút mỗi người tự suy luận | Bản nháp đầu đưa ra quá nhiều nhánh (4 actor, 5 pain P1–P5) cho 3 cuộc phỏng vấn; chưa chọn được hướng để điều tra | Rút về 1 actor chính (sinh viên quay lại nhóm chat) và 2 pain cạnh tranh A/B; chọn A để điều tra trước, có ghi lý do |
+| 2 | Nguyễn Huy Hoàng (Claude) | Gợi ý cách diễn đạt câu hỏi, rà soát câu dẫn dắt, lời mở đầu, kịch bản phỏng vấn 15 phút | Kịch bản sàng lọc có câu có/không "Lúc đó bạn có kéo lên đọc lại không?" — khi phỏng vấn, câu tương tự (00:40) khiến Hưng trả lời chung chung "Thường thì…". Guide chỉ nghĩ tới một nhóm chat, bỏ sót tình huống có quá nhiều nhóm (00:24) | Bỏ câu có/không, vào thẳng story opener; thêm câu hỏi "mở nhóm nào trước, vì sao?" (đánh dấu [v2]) |
+| 3 | Nguyễn Huy Hoàng (Whisper medium, chạy trên máy) | Bóc băng tự động bản ghi 2A202603366 thành chữ có mốc thời gian | Bản chữ sai nhiều từ tiếng Việt (ví dụ "ghi âm" → "nghiêm", "vì mình" → "chức vợp", "build phase" → "bill pay", "đột xuất" → "đồ suất") | Interviewer tự nghe lại toàn bộ bản ghi và sửa bản chữ trước khi dùng làm quote |
+| ‹…› | ‹Trương Anh Đức / Nguyễn Hoàng Trung, nếu có dùng› | ‹…› | ‹…› | ‹…› |
+| 3 | — | Không dùng AI viết Practice Reflection và Practice Note | — | — |
 
 ---
 
