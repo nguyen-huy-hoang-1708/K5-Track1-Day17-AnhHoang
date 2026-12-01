@@ -6,7 +6,7 @@
 
 ## 1. Case đã chọn
 
-**Case 10 — Nhắn tin (Zalo / Messenger): Tóm tắt nhóm chat chưa đọc** (một trong 6 case cho sẵn).
+**Case mở — Nhắn tin (Zalo / Messenger): Tóm tắt nhóm chat chưa đọc** (một trong 6 case cho sẵn).
 
 Nhóm **AnhHoang** — danh sách thành viên và mã học viên ở [TEAM.md](TEAM.md).
 
