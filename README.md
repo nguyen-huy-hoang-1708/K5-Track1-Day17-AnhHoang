@@ -1,21 +1,23 @@
-# K5-Track1-Day17-AnhHoang — Problem Interview · Case 10: Tóm tắt nhóm chat chưa đọc
-
-> ⚠️ Các chỗ `‹…›` là phần **bạn tự điền**. Bản này là nháp; Chặng 1 yêu cầu mỗi người tự suy luận 15 phút đầu **không dùng AI**, rồi nhóm hội tụ — hãy đối chiếu bản này với nháp của nhóm và sửa theo kết quả thật của nhóm.
+# K5-Track1-Day17-AnhHoang — Problem Interview · Case mở: Tóm tắt nhóm chat chưa đọc
 
 ---
 
 ## 1. Case đã chọn
 
-**Case mở — Nhắn tin (Zalo / Messenger): Tóm tắt nhóm chat chưa đọc** (một trong 6 case cho sẵn).
+**Case mở — Nhắn tin (Zalo / Messenger): Tóm tắt nhóm chat chưa đọc** 
 
-Nhóm **AnhHoang** — danh sách thành viên và mã học viên ở [TEAM.md](TEAM.md).
+| | |
+|---|---|
+| Tên nhóm | AnhHoang |
+| Case | Case mở — Nhắn tin (Zalo / Messenger): Tóm tắt nhóm chat chưa đọc |
 
----|---|
-| Mã học viên | ‹MHV› |
-| Họ tên | ‹Họ và tên› |
-| Tên nhóm | ‹Tên nhóm› |
-| Thành viên | ‹Thành viên 1›, ‹Thành viên 2›, ‹Thành viên 3› |
-| Case | Case 10 — Nhắn tin (Zalo / Messenger): Tóm tắt nhóm chat chưa đọc |
+**Thành viên** (xem thêm [TEAM.md](TEAM.md)):
+
+| Họ tên | Mã học viên |
+|---|---|
+| Nguyễn Huy Hoàng | 2A202603366 |
+| Trương Anh Đức | 2A202604096 |
+| Nguyễn Hoàng Trung | 2A202603826 |
 
 ---
 
@@ -208,7 +210,7 @@ Chúng tôi cần nói chuyện với người đã **mở một nhóm chat họ
 3. **Sau khi phỏng vấn, nhóm đã sửa Conversation Guide ở đâu và vì sao?**
    ‹…›
 
-### ‹Họ tên thành viên 2› — ‹MHV›
+### Trương Anh Đức — 2A202604096
 
 1. **Câu hỏi nào đã giúp user kể một tình huống cụ thể?**
    ‹…›
@@ -217,7 +219,7 @@ Chúng tôi cần nói chuyện với người đã **mở một nhóm chat họ
 3. **Sau khi phỏng vấn, nhóm đã sửa Conversation Guide ở đâu và vì sao?**
    ‹…›
 
-### ‹Họ tên thành viên 3› — ‹MHV›
+### Nguyễn Hoàng Trung — 2A202603826
 
 1. **Câu hỏi nào đã giúp user kể một tình huống cụ thể?**
    ‹…›

@@ -1,7 +1,7 @@
 # Kịch bản phỏng vấn — 15 phút
 
 > In ra hoặc mở trên máy bên cạnh. **Chữ thường** = câu nói gần như nguyên văn. *Chữ nghiêng* = ghi chú cho bạn, không đọc to.
-> **3 điều cấm:** không nói "AI", "tóm tắt", "tính năng / app". Không hỏi "bạn có muốn…", "nếu có… bạn có dùng không". Không cho xem đề Case 10.
+> **3 điều cấm:** không nói "AI", "tóm tắt", "tính năng / app". Không hỏi "bạn có muốn…", "nếu có… bạn có dùng không". Không cho xem đề case.
 
 **Chuẩn bị trước:** bật sẵn app ghi âm (chưa bấm ghi) · mở `<MHV>-notes.md` · đồng hồ bấm giờ · nước uống.
 
