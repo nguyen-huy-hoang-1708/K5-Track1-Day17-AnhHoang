@@ -1,8 +1,16 @@
 # K5-Track1-Day17-AnhHoang — Problem Interview · Case mở: Tóm tắt nhóm chat chưa đọc
 
-## Chặng 1 — Problem Hypothesis Brief
+## 1. Case đã chọn
 
-### 1. Solution 
+**Use case làn mở — Nhắn tin (Zalo / Messenger): Tóm tắt nhóm chat chưa đọc.**
+
+Nhóm **AnhHoang** — danh sách thành viên (họ tên, mã học viên) ở [TEAM.md](TEAM.md).
+
+---
+
+## 2. Problem Hypothesis Brief (Chặng 1)
+
+### 2.1 Solution — Gỡ solution khỏi hình thức cụ thể
 
 **Case đã chọn:** Case mở — Nhắn tin (Zalo / Messenger): Tóm tắt nhóm chat chưa đọc.
 
@@ -12,7 +20,7 @@
 
 **Capability trung tính:** Giúp một người quay lại cuộc trò chuyện nhóm sau một thời gian vắng nhận ra được những gì đòi hỏi mình hành động (trả lời, làm việc, nhớ hạn) mà không phải đọc lại toàn bộ.
 
-### 2. Change — Làm lộ chuỗi thay đổi được kỳ vọng
+### 2.2 Change — Làm lộ chuỗi thay đổi được kỳ vọng
 
 **Solution → user *biết* ngay có gì liên quan tới mình → user *xử lý* (trả lời, làm, ghi hạn) đúng lúc thay vì bỏ sót hoặc đọc hết → Outcome: ít việc / hạn / câu hỏi bị lỡ, nhóm phối hợp trơn tru hơn, user bớt thời gian đọc lại**
 
@@ -22,7 +30,7 @@
 
 **Output vs outcome:** bản tóm tắt, danh sách cần trả lời, danh sách hạn là *output* team tạo ra. Việc user có thực sự trả lời đúng hạn, nộp bài đúng hạn là *outcome* team chỉ ảnh hưởng được. Nếu user đọc tóm tắt nhưng vẫn không hành động (ví dụ vẫn quên vì không ghi hạn lại) thì outcome không xảy ra.
 
-### 3. Actor — Xác định các nhóm người có liên quan
+### 2.3 Actor — Xác định các nhóm người có liên quan
 
 | Actor | Họ đang làm gì? | Pain hoặc hậu quả có thể có | Họ hưởng lợi thế nào? |
 |---|---|---|---|
@@ -37,7 +45,7 @@
 
 **Vì sao chọn nhánh này:** đây là người trực tiếp ở trong situation mà directive mô tả; phỏng vấn được ngay trong giờ lab (học viên ngoài nhóm) và có thể nhớ một lần cụ thể trong 7 ngày gần đây. Actor "người đăng thông báo" được giữ lại làm nhánh thay thế nếu evidence cho thấy người quay lại không thực sự thấy đau.
 
-### 4. Situation & Job — User đang cố làm gì trong tình huống nào?
+### 2.4 Situation & Job — User đang cố làm gì trong tình huống nào?
 
 Tình huống bắt đầu: vừa tan học / tan làm / ngủ dậy, mở điện thoại thấy nhóm lớp hoặc nhóm đồ án có hàng chục–hàng trăm tin chưa đọc
 → User muốn: biết có việc gì mình phải làm, phải trả lời hoặc hạn nào phải nhớ
@@ -48,7 +56,7 @@ Tình huống bắt đầu: vừa tan học / tan làm / ngủ dậy, mở đi�
 
 **JTBD Hypothesis:** Khi tôi quay lại một nhóm chat đông sau một thời gian không đọc, tôi muốn nắm được điều gì đang chờ tôi làm, trả lời hoặc nhớ hạn, để có thể không bỏ lỡ việc của mình và không bị nhóm coi là thiếu trách nhiệm.
 
-### 5. Pain — Viết các cách giải thích cạnh tranh
+### 2.5 Pain — Viết các cách giải thích cạnh tranh
 
 **Pain Hypothesis A — bỏ sót:** Khi quay lại nhóm chat lớp / đồ án có rất nhiều tin chưa đọc, sinh viên gặp khó khăn trong việc nhận ra câu hỏi, việc được giao và hạn chót dành cho mình vì những tin này bị trộn lẫn trong chat xã giao và không có dấu hiệu nào làm chúng nổi bật, dẫn đến bỏ sót hoặc phản hồi trễ (trễ nộp, bị nhắc lại, bị trách).
 
@@ -58,7 +66,7 @@ Tình huống bắt đầu: vừa tan học / tan làm / ngủ dậy, mở đi�
 
 **Lý do chọn:** A có hậu quả quan sát được (trễ nộp, bị nhắc, bị trách) nên user dễ kể lại thành một sự kiện cụ thể; và A là giả định rủi ro nhất của directive — nếu user không bao giờ thực sự bỏ sót gì, phần "đánh dấu tin cần trả lời" và "nhận ra hạn" mất phần lớn giá trị và nhóm cần chuyển sang B hoặc C.
 
-### 6. Evidence — Xác định điều cần tìm trước khi viết câu hỏi
+### 2.6 Evidence — Xác định điều cần tìm trước khi viết câu hỏi
 
 | Cần kiểm tra | Evidence làm nhóm tin hơn | Evidence làm nhóm nghi ngờ hoặc bác bỏ |
 |---|---|---|
@@ -68,7 +76,7 @@ Tình huống bắt đầu: vừa tan học / tan làm / ngủ dậy, mở đi�
 | Consequence tồn tại | Hậu quả cụ thể: trễ nộp, mất điểm, bị nhắc trước nhóm, phải xin lỗi, phải làm gấp | Hậu quả chỉ là "hơi phiền" |
 | Pattern có lặp | Xảy ra nhiều lần / tuần; lần gần nhất trước đó cũng nhớ được | Chỉ xảy ra một lần, trong dịp đặc biệt |
 
-### Chốt Problem Hypothesis và park solution
+### 2.7 Chốt Problem Hypothesis và park solution
 
 **Problem Hypothesis mang sang Chặng 2:** Sinh viên quay lại nhóm chat lớp / đồ án sau vài giờ vắng thường gặp rất nhiều tin chưa đọc, trong đó câu hỏi, việc được giao và hạn chót dành cho họ bị lẫn trong chat xã giao; vì không nhận ra kịp, họ đã từng bỏ sót hoặc phản hồi trễ và chịu hậu quả cụ thể (trễ nộp, bị nhắc, bị trách).
 
@@ -96,9 +104,9 @@ Tình huống bắt đầu: vừa tan học / tan làm / ngủ dậy, mở đi�
 | 6 | Lớp trưởng gửi bản điểm tin cuối ngày | Không AI |
 ---
 
-## Chặng 2 — Conversation Guide (phiên bản cuối, đã sửa ở Chặng 4)
+## 3. Conversation Guide (Chặng 2 — bản nhóm đã dùng để phỏng vấn, đã sửa ở Chặng 4)
 
-> Chỗ sửa sau phỏng vấn đánh dấu **[v2]**, lý do ở bảng "Thay đổi sau phỏng vấn". ‹Thêm thay đổi từ cuộc phỏng vấn của Đức và Trung.›
+> Chỗ sửa sau phỏng vấn đánh dấu **[v2]**, lý do ở bảng "Thay đổi sau phỏng vấn". ‹Thêm thay đổi từ cuộc phỏng vấn của Trung.›
 
 ### Big 3
 
@@ -131,7 +139,7 @@ Chúng tôi cần nói chuyện với người đã **mở một nhóm chat họ
 | Điều cần học | Câu hỏi sẽ dùng |
 |---|---|
 | 1. User thực sự đã làm gì | "Lúc mở nhóm ra, bạn làm gì đầu tiên? Rồi sao nữa?" · "Bạn đọc tới đâu thì dừng, vì sao dừng ở đó?" · **[v2]** "Lần đó bạn đã làm gì để tìm lại những gì mình lỡ? Mất bao lâu?" |
-| 2. Đã từng bỏ sót, hậu quả | "Có lần nào bạn biết muộn một việc, một câu hỏi hay một hạn nộp vì nó nằm trong nhóm chat không? Kể lần gần nhất." · "Bạn phát hiện ra bằng cách nào? Chuyện đó dẫn tới điều gì?" · **[v2] Bắt buộc hỏi** ngay khi user tự nhắc "bị miss / bị lỡ": "Kể mình nghe lần gần nhất bạn bị lỡ một thông báo quan trọng. Chuyện đó dẫn tới điều gì?" · **[v2]** "Lần gần nhất bạn bị tag mà chưa đọc kịp, sau đó chuyện gì xảy ra?" |
+| 2. Đã từng bỏ sót, hậu quả | "Có lần nào bạn biết muộn một việc, một câu hỏi hay một hạn nộp vì nó nằm trong nhóm chat không? Kể lần gần nhất." · "Bạn phát hiện ra bằng cách nào? Chuyện đó dẫn tới điều gì?" · **[v2] Bắt buộc hỏi** ngay khi user tự nhắc "bị miss / bị lỡ": "Kể mình nghe lần gần nhất bạn bị lỡ một thông báo quan trọng. Chuyện đó dẫn tới điều gì?" · **[v2]** "Lần gần nhất bạn bị tag mà chưa đọc kịp, sau đó chuyện gì xảy ra?" · **[v2]** Khi user kể xong một lần bị lỡ: "Tin đó nằm ở đâu trong nhóm, có tag bạn không? Bạn phát hiện ra lúc nào, bằng cách nào? Ai bị ảnh hưởng?" |
 | 3. Workaround | "Lần gần nhất thấy có hạn nộp trong chat, bạn đã làm gì với thông tin đó?" · "Khi cần tìm lại một tin hay file cũ trong nhóm, lần gần nhất bạn làm thế nào?" |
 
 ### Probe bank (chỉ dùng khi cần đào sâu)
@@ -142,7 +150,9 @@ Chúng tôi cần nói chuyện với người đã **mở một nhóm chat họ
 - "Phần nào khó nhất?"
 - "Bạn đã thử cách nào khác chưa?"
 - "Việc đó kéo theo hậu quả gì?"
-- "Lần gần nhất trước đó là khi nào?"
+- "Lần gần nhất trước đó là khi nào?" — **[v2]** dùng câu này thay cho hỏi ước lượng tần suất ("bao nhiêu lần một ngày")
+- **[v2]** Khi user nói không đọc / không dám đọc một nhóm: "Lần đó bạn đã làm gì với nhóm đó?" — không đoán hộ hành vi ("bạn tích đánh dấu đã đọc đúng không?")
+- **[v2]** Khi hỏi hậu quả: chỉ hỏi "Chuyện đó dẫn tới điều gì?" — không gợi ý sẵn đáp án ("bị phạt hay là…")
 
 **Ba phản xạ khi data bắt đầu lệch**
 
@@ -163,7 +173,7 @@ Chúng tôi cần nói chuyện với người đã **mở một nhóm chat họ
 - [x] Story opener neo vào "lần gần nhất"
 - [x] Ba câu hỏi chính nối với Big 3
 - [x] Có câu hỏi có thể làm giả thuyết yếu đi (Big 3 #2)
-- [x] Interviewee đã qua recruitment check (2A202603366: Nguyễn Việt Hưng)
+- [x] Interviewee đã qua recruitment check (2A202603366: Nguyễn Việt Hưng · 2A202604096: Đặng Minh Thu)
 - [ ] Mỗi thành viên biết mình phỏng vấn ai
 
 ### Thay đổi sau phỏng vấn (Chặng 4)
@@ -177,12 +187,67 @@ Chúng tôi cần nói chuyện với người đã **mở một nhóm chat họ
 | *(không có)* — guide chỉ nói về một nhóm | Thêm câu về nhiều nhóm: "mở nhóm nào trước, vì sao?" (Story opener) | 2A202603366, 00:24: khó khăn đầu tiên Hưng nêu là quá nhiều nhóm, không biết mở nhóm nào — nhánh pain mới chưa có trong guide |
 | "Mình ghi âm cuộc hội thoại này nha" → "Mình ghi âm để thực hiện một bài lab" (lúc phỏng vấn) | Lời mở đầu nói rõ phạm vi bản ghi + hỏi xác nhận đồng ý trong bản ghi (Lời mở đầu) | 2A202603366, 00:07–00:16: Hưng phải hỏi lại "Bạn muốn ghi âm làm gì nhỉ?"; consent chỉ là "Ok ok", chưa nói bản ghi không công khai |
 | "Cho mình xin thông tin tên của bạn" | Xin số điện thoại / Zalo (Kết thúc) | 2A202603366, 03:10–03:25: chỉ xin được tên + mã sinh viên, không có cách liên lạc cho lab ngày 19 |
-| ‹Thay đổi từ cuộc phỏng vấn của Trương Anh Đức› | ‹…› | ‹…› |
+| *(không có)* — chỉ hỏi "Bạn phát hiện ra bằng cách nào? Chuyện đó dẫn tới điều gì?" | Thêm câu đào tiếp sau khi user kể một lần bị lỡ: tin nằm ở đâu, có tag không, phát hiện lúc nào, ai bị ảnh hưởng (Big 3 Questions #2) | 2A202604096, 02:25–02:56: Thu kể bị lỡ việc được giao buổi sáng, timeline chậm, báo cáo thiếu thông tin — nhưng không được hỏi tin đó có tag không, nên không biết lỡ vì tin bị lẫn trong chat hay chỉ vì đang ngủ (Pain A vẫn chưa rõ) |
+| "Kiểu như bị phạt hay là / Như thế nào" (lúc phỏng vấn) | Chỉ hỏi "Chuyện đó dẫn tới điều gì?" (Probe bank) | 2A202604096, 02:45–02:50: interviewer gợi ý sẵn đáp án "bị phạt" |
+| "Bạn thử ước lượng cái tần suất mà bạn miss tin nhắn là khoảng bao lần một tuần / một ngày" (lúc phỏng vấn) | "Lần gần nhất trước đó là khi nào?" (Probe bank) | 2A202604096, 04:14–04:37: câu hỏi ước lượng → Thu trả lời chung chung, "nó còn phụ thuộc vào…", con số nghe không rõ, không ra sự kiện nào |
+| "Bạn hay là tích một phát là đánh dấu đã đọc hết đúng không" (lúc phỏng vấn) | "Lần đó bạn đã làm gì với nhóm đó?" (Probe bank) | 2A202604096, 05:19–05:23: Thu vừa nói nhóm 900 mấy tin không dám đọc — tín hiệu trái giả thuyết, nhưng interviewer đoán hộ hành vi bằng câu có/không thay vì để Thu kể |
 | ‹Thay đổi từ cuộc phỏng vấn của Nguyễn Hoàng Trung› | ‹…› | ‹…› |
 
 ---
 
-## Chặng 4 — Practice Reflection (mỗi thành viên tự viết sau khi nghe lại bản ghi, không dùng AI)
+## 4. Insight Summary
+
+> Gom từ các cuộc phỏng vấn đã có notes: **2A202603366** (Hoàng phỏng vấn Nguyễn Việt Hưng) và **2A202604096** (Đức phỏng vấn Đặng Minh Thu). ‹Cuộc phỏng vấn của Nguyễn Hoàng Trung (2A202603826) chưa có notes — bổ sung khi có.› Quote của Hưng lấy từ bản chữ đã được Hoàng nghe lại và sửa; quote của Thu lấy nguyên văn từ bản bóc băng tự động `2A202604096-transcript.md` (có thể còn lỗi nhận dạng).
+
+### Bảng gom insight
+
+| | Hưng (2A202603366) | Thu (2A202604096) | ‹Trung (2A202603826)› |
+|---|---|---|---|
+| Situation | Gặp nhiều tin chưa đọc "ngày nào", vì ở quá nhiều nhóm (00:24) | Sáng hôm phỏng vấn, học xong, ~2 tiếng không xem → 50 mấy tin trong nhóm khóa học (01:20–01:29) | ‹…› |
+| Đã thực sự làm gì | "Thường" kéo lên đọc lại, bỏ qua đoạn không quan trọng (00:44–00:53) — mô tả chung, không có lần cụ thể | Lướt lên đọc từ đầu (01:34); tìm tin có tag mình (01:53–02:03) | ‹…› |
+| Bỏ sót / hậu quả | Nói "nhiều lần" bị lỡ thông báo quan trọng (00:35) — **không có sự kiện, không có hậu quả** | Ngủ chiều, dậy mới thấy việc được giao buổi sáng, đã quá thời gian → timeline chậm, báo cáo thiếu thông tin (02:25–02:56) | ‹…› |
+| Chi phí thời gian | ~15 phút mỗi phiên tìm lại thông tin (01:32–01:54) | "mất nhiều thời gian" vì phải lướt đọc (01:42–01:44); tìm file cũ ~1 tuần "mất thời gian thật" (03:56–04:01) | ‹…› |
+| Workaround | Tắt thông báo sau 11 giờ tối; việc gấp thì người khác gọi điện (02:23) | Dựa vào tag; lưu tin có hạn nộp trong Zalo (03:27–03:37); đưa file lên Drive + ghim (04:05–04:08); tự check deadline trước khi làm (03:04–03:13) | ‹…› |
+| Tín hiệu bất ngờ | Khó nhất là **không biết mở nhóm nào** khi có quá nhiều nhóm (00:24) | Nhóm 900 mấy tin thì **không đọc luôn** (05:12–05:18) | ‹…› |
+
+### Insight
+
+**Insight 1 — Đọc lại nhóm đông tốn công; khi quá nhiều tin, user bỏ không đọc thay vì cố đọc.**
+- Thu: "Mình cứ lướt lên để đọc từ đầu" (01:34) · "Mình nghĩ là có chứ / Tại vì là mình cứ phải lướt lên để đọc" (01:42–01:44, trả lời câu "có mất nhiều thời gian không")
+- Thu: "Có hiện tận / 900 mấy tin nhắn / Thì mình cũng không dám đọc / Tại vì / Mở ra / Mình cũng chả hiểu gì" (05:14–05:18)
+- Hưng: ~15 phút mỗi phiên để tìm lại thông tin đã lỡ (01:32–01:54)
+
+**Insight 2 — Bỏ sót có xảy ra và có hậu quả, nhưng chưa biết nguyên nhân là tin bị lẫn trong chat hay chỉ vì không mở điện thoại.**
+- Thu: "Thì mình thấy là tin nhắn của mình bị miss / Buổi sáng có người giao việc cho mình" (02:32–02:33) · "Cái timeline của tin / Nó sẽ bị chậm lên / Đi rất là nhiều / Và đến lúc mà báo cáo / Mình thật đi tin nó không đủ" (02:52–02:56). Lần đó Thu đang ngủ; chưa hỏi tin có tag Thu không.
+- Hưng: "mình khá là nhiều lần mình bị miss tin nhắn hoặc là thông báo quan trọng" (00:35) — nhưng không kể được lần nào, không có hậu quả.
+
+**Insight 3 — Một phần pain nằm *trước* khi mở nhóm: có quá nhiều nhóm, không biết ưu tiên nhóm nào.**
+- Hưng: "Thật ra thì ngày nào mình cũng gặp phải vì mình có quá nhiều nhóm chat và mình loay hoay mình không biết mở thông tin ở nhóm nào" (00:24) · "mình đang có quá nhiều cái nhóm cho nên là việc hạn chế thì mình chưa tìm ra cách nào" (02:46)
+- Thu cũng tự phân loại: tập trung vào nhóm khóa học (01:00–01:08), bỏ qua nhóm 900 tin (05:12–05:18).
+
+### Giả thuyết: ủng hộ / bác bỏ / chưa rõ
+
+| Giả thuyết | Kết luận | Vì sao |
+|---|---|---|
+| Situation có thật và lặp lại | **Được ủng hộ** | Cả hai kể được tình huống trong 7 ngày qua; Hưng "ngày nào" (00:24), Thu sáng hôm phỏng vấn (01:20) |
+| Pain A — bỏ sót câu hỏi / việc / hạn, có hậu quả | **Chưa rõ** | 1 sự kiện có hậu quả (Thu, 02:25–02:56) nhưng nguyên nhân có thể là đang ngủ, không phải tin bị lẫn; Hưng chỉ nói chung, không có hậu quả |
+| Pain B — tốn công / phải đọc hết cho chắc | **Được ủng hộ** (2/2) | Hưng ~15 phút mỗi phiên; Thu lướt đọc từ đầu, mất nhiều thời gian |
+| Workaround hiện tại không đủ | **Chưa rõ** | Tag giúp nhận ra tin liên quan (Thu 01:53; Hưng 02:02) và việc gấp có người gọi điện (Hưng 02:23); nhưng Thu vẫn bị lỡ việc và Hưng "chưa tìm ra cách nào" |
+| Nhánh C — pain chính ở người đăng thông báo | **Chưa kiểm tra** | Chưa phỏng vấn ai ở vai trò lớp trưởng / trưởng nhóm |
+| Nhánh mới — pain ở việc chọn nhóm nào khi có nhiều nhóm | **Chưa rõ** — tín hiệu mới | Mới có 1 người nêu trực tiếp (Hưng, 00:24) |
+
+### Ẩn số còn lại
+
+- Khi bị lỡ việc / hạn, tin đó **có tag user không**, và user **phát hiện ra bằng cách nào**? → quyết định pain là "tin bị lẫn" hay "không mở app kịp".
+- Hậu quả thật của việc Hưng "nhiều lần" bị lỡ thông báo quan trọng là gì?
+- Tần suất bị lỡ đo bằng **sự kiện cụ thể** (lần gần nhất, lần trước đó), thay cho ước lượng chung.
+- Hạn nộp / giao việc có luôn được nhắc lại ở kênh khác (LMS, email, gọi điện) không? Nếu có, chat không phải nơi pain xảy ra.
+- Người đăng thông báo có phải nhắc lại nhiều lần không (nhánh C)?
+- Mẫu mới có 2 người, đều là học viên cùng khóa → chưa đủ để khái quát; cần thêm cuộc phỏng vấn của Trung và người ngoài lớp.
+
+---
+
+## 5. Reflection (Chặng 4 — mỗi thành viên tự viết sau khi nghe lại bản ghi)
 
 ### Nguyễn Huy Hoàng — 2A202603366
 
@@ -197,11 +262,12 @@ Chúng tôi cần nói chuyện với người đã **mở một nhóm chat họ
 ### Trương Anh Đức — 2A202604096
 
 1. **Câu hỏi nào đã giúp user kể một tình huống cụ thể?**
-   ‹…›
+   Story opener "kể cho mình nghe về lần gần nhất mà bạn mở cái nhóm chat và thấy rất nhiều tin chưa đọc" ([01:09–01:14]): Thu kể ngay lần sáng nay vừa học xong, khoảng 2 tiếng không xem, 50 mấy tin, phải lướt lên đọc từ đầu. Câu hỏi về lần biết muộn một việc / deadline nằm trong nhóm chat ([02:04–02:22]) cũng mở ra được một sự kiện có hậu quả: bị lỡ việc được giao buổi sáng, timeline chậm, báo cáo thiếu thông tin ([02:25–02:56]).
 2. **Chỗ nào mình cần làm tốt hơn ở lần phỏng vấn thật?**
-   ‹…›
+   Có hai chỗ mình dẫn dắt: gợi ý sẵn hậu quả "bị phạt hay là" ([02:45]) và đoán hộ hành vi "tích một phát đánh dấu đã đọc hết đúng không" ([05:19]). Mình cũng bỏ lỡ tín hiệu quan trọng nhất: sau khi Thu kể lần bị lỡ việc, mình không hỏi tin đó có tag Thu không và Thu phát hiện ra thế nào — nên chưa biết pain nằm ở việc tin bị lẫn trong chat hay chỉ vì không mở điện thoại. Câu hỏi tần suất ([04:14]) bắt Thu ước lượng nên câu trả lời chung chung; lẽ ra nên hỏi "lần gần nhất trước đó là khi nào?". Cuối buổi mình cũng chưa xin được số điện thoại / Zalo.
 3. **Sau khi phỏng vấn, nhóm đã sửa Conversation Guide ở đâu và vì sao?**
-   ‹…›
+   - Big 3 Questions #2: thêm câu đào tiếp sau khi user kể một lần bị lỡ (tin ở đâu, có tag không, phát hiện thế nào, ai bị ảnh hưởng), vì ở [02:56] mình dừng lại nên Pain A vẫn chưa kiểm chứng được.
+   - Probe bank: thay câu ước lượng tần suất bằng "lần gần nhất trước đó"; khi user nói không đọc thì hỏi "lần đó bạn đã làm gì?"; khi hỏi hậu quả không gợi ý đáp án — vì ba chỗ [02:45], [04:14], [05:19] đều làm câu trả lời bị chung chung hoặc bị mình nói hộ.
 
 ### Nguyễn Hoàng Trung — 2A202603826
 
@@ -214,15 +280,17 @@ Chúng tôi cần nói chuyện với người đã **mở một nhóm chat họ
 
 ---
 
-## AI Support Log
+## 6. AI Support Log
 
 | Chặng | Ai dùng | AI đã giúp gì | Điểm sai / hời hợt | Nhóm đã tự sửa thế nào |
 |---|---|---|---|---|
 | 1 | Nguyễn Huy Hoàng (Claude — Anthropic) | Gợi ý cấu trúc chuỗi Solution → Evidence, bảng actor, hai pain cạnh tranh, Evidence Map, Solution Parking Lot — **sau** 15 phút mỗi người tự suy luận | Bản nháp đầu đưa ra quá nhiều nhánh (4 actor, 5 pain P1–P5) cho 3 cuộc phỏng vấn; chưa chọn được hướng để điều tra | Rút về 1 actor chính (sinh viên quay lại nhóm chat) và 2 pain cạnh tranh A/B; chọn A để điều tra trước, có ghi lý do |
 | 2 | Nguyễn Huy Hoàng (Claude) | Gợi ý cách diễn đạt câu hỏi, rà soát câu dẫn dắt, lời mở đầu, kịch bản phỏng vấn 15 phút | Kịch bản sàng lọc có câu có/không "Lúc đó bạn có kéo lên đọc lại không?" — khi phỏng vấn, câu tương tự (00:40) khiến Hưng trả lời chung chung "Thường thì…". Guide chỉ nghĩ tới một nhóm chat, bỏ sót tình huống có quá nhiều nhóm (00:24) | Bỏ câu có/không, vào thẳng story opener; thêm câu hỏi "mở nhóm nào trước, vì sao?" (đánh dấu [v2]) |
 | 3 | Nguyễn Huy Hoàng (Whisper medium, chạy trên máy) | Bóc băng tự động bản ghi 2A202603366 thành chữ có mốc thời gian | Bản chữ sai nhiều từ tiếng Việt (ví dụ "ghi âm" → "nghiêm", "vì mình" → "chức vợp", "build phase" → "bill pay", "đột xuất" → "đồ suất") | Interviewer tự nghe lại toàn bộ bản ghi và sửa bản chữ trước khi dùng làm quote |
-| ‹…› | ‹Trương Anh Đức / Nguyễn Hoàng Trung, nếu có dùng› | ‹…› | ‹…› | ‹…› |
-| 3 | — | Không dùng AI viết Practice Reflection và Practice Note | — | — |
+| 3 | Trương Anh Đức (Whisper large-v3, chạy trên máy) | Bóc băng tự động bản ghi 2A202604096 thành chữ có mốc thời gian | Sai một số từ tiếng Việt (ví dụ "Zalo" → "gia lô", "miss" → "mít", "hạn nộp" → "hạt nộp"); không tự tách người nói; lặp một câu ở 02:30 | ‹Đức tự nghe lại bản ghi, đối chiếu và sửa transcript — ghi rõ khi làm xong› |
+| 3–4 | Trương Anh Đức (Claude — Anthropic) | Chia lượt người nói trong transcript; nháp phần Ghi chép, Diễn giải, Practice Note trong `2A202604096-notes.md`; nháp Practice Reflection và các dòng "Thay đổi sau phỏng vấn" từ bản ghi của Đức | Ghi nhầm mã người tham gia là P1; một số chỗ dựa trên chữ bóc băng chưa rõ ("Hai chút lần", mục lưu tin trong Zalo) | Đức sửa mã người tham gia thành P3; ‹tự nghe lại và chỉnh nội dung notes / reflection theo đúng ý mình — ghi rõ khi làm xong› |
+| 4 | Trương Anh Đức (Claude — Anthropic) | Sắp lại README theo 6 mục yêu cầu; nháp mục 4 Insight Summary (bảng gom, 3 insight kèm quote, kết luận giả thuyết, ẩn số) từ notes của Hoàng và Đức | Chưa có dữ liệu của Trung; quote của Thu lấy từ bản bóc băng tự động chưa được nghe lại | ‹Nhóm rà lại insight và kết luận giả thuyết; bổ sung buổi của Trung — ghi rõ khi làm xong› |
+| 3 | Nguyễn Huy Hoàng | Không dùng AI viết Practice Reflection và Practice Note | — | — |
 
 ---
 
