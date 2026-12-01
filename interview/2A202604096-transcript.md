@@ -3,11 +3,8 @@
 | | |
 |---|---|
 | Interviewer | Trương Anh Đức — 2A202604096 |
-| Người tham gia | P1 |
-| Bản ghi | [2A202604096-recording.m4a](2A202604096-recording.m4a) (≈ 5:56) |
-| Cách tạo | Chuyển giọng nói thành chữ tự động bằng Whisper large-v3 (chạy local), giữ nguyên lời của cả hai bên, không tóm tắt hay sửa ý |
-
-> Lời được giữ nguyên như công cụ nhận dạng. Một số từ có thể bị nhận sai, cần nghe lại để đối chiếu. Phần chia người nói được gán thủ công theo ngữ cảnh. `[mm:ss]` là thời điểm trong bản ghi.
+| Người tham gia | Đặng Minh Thu |
+| Bản ghi | [2A202604096-recording.m4a](2A202604096-recording.m4a)
 
 **Người phỏng vấn (Trương Anh Đức):**
 
@@ -21,7 +18,7 @@
 [00:14] Trung bình là khoảng  
 [00:16] Bao nhiêu tin nhắn là bạn bị mít không  
 
-**Người tham gia (P1):**
+**Người tham gia (Đặng Minh Thu):**
 
 [00:18] Cái khoảng thời gian đấy mà  
 [00:22] Tin nhắn nhóm là có đông hay không  
@@ -48,7 +45,7 @@
 [00:56] Trong đó có nhóm nào  
 [00:58] Hay có công việc quan trọng không  
 
-**Người tham gia (P1):**
+**Người tham gia (Đặng Minh Thu):**
 
 [01:00] Nhóm chat thì  
 [01:02] Nếu mà trong cái phạm vi của cái khóa học này  
@@ -65,7 +62,7 @@
 [01:16] Kiểu như là khi nào  
 [01:18] Rồi lúc đấy bạn vừa làm gì xong  
 
-**Người tham gia (P1):**
+**Người tham gia (Đặng Minh Thu):**
 
 [01:20] Có mình vừa mở ra  
 [01:22] Lúc mà sáng nay mình học xong  
@@ -85,7 +82,7 @@
 
 [01:40] Thế có mất nhiều thời gian không  
 
-**Người tham gia (P1):**
+**Người tham gia (Đặng Minh Thu):**
 
 [01:42] Mình nghĩ là có chứ  
 [01:44] Tại vì là mình cứ phải lướt lên để đọc  
@@ -96,7 +93,7 @@
 [01:49] Thì có tin nhắn nào nó đề cập đến bạn không  
 [01:51] Và bạn nhận ra nó bằng cách nào  
 
-**Người tham gia (P1):**
+**Người tham gia (Đặng Minh Thu):**
 
 [01:53] Ví dụ như trong gia lô  
 [01:55] Thì cái tiền này nó sẽ  
@@ -119,7 +116,7 @@
 [02:21] Thì bạn có thể chia sẻ cho mình  
 [02:22] Một chút về lần đấy không  
 
-**Người tham gia (P1):**
+**Người tham gia (Đặng Minh Thu):**
 
 [02:25] Có ví dụ như là trường hợp đấy  
 [02:26] Hôm đấy là buổi chiều  
@@ -145,7 +142,7 @@
 [02:48] Kiểu như bị phạt hay là  
 [02:50] Như thế nào  
 
-**Người tham gia (P1):**
+**Người tham gia (Đặng Minh Thu):**
 
 [02:51] Nhận hộ quả hay đương nhiên là  
 [02:52] Cái timeline của tin  
@@ -161,7 +158,7 @@
 [03:00] Đi rất là nhiều  
 [03:00] Thay đổi cái cách theo dõi nhóm không  
 
-**Người tham gia (P1):**
+**Người tham gia (Đặng Minh Thu):**
 
 [03:01] Mình nghĩ là có  
 [03:03] Nếu mà thay đổi  
@@ -188,7 +185,7 @@
 [03:24] Thì bạn đã  
 [03:25] Làm gì với cái thông tin đấy  
 
-**Người tham gia (P1):**
+**Người tham gia (Đặng Minh Thu):**
 
 [03:27] Thì thường là  
 [03:28] Mình sẽ  
@@ -216,7 +213,7 @@
 [03:45] Làm như thế nào  
 [03:46] Và mất bao lâu  
 
-**Người tham gia (P1):**
+**Người tham gia (Đặng Minh Thu):**
 
 [03:47] Thường thì mình sẽ  
 [03:49] Mở luôn  
@@ -260,7 +257,7 @@
 [04:24] Bao lần một ngày  
 [04:25] Một ngày đi  
 
-**Người tham gia (P1):**
+**Người tham gia (Đặng Minh Thu):**
 
 [04:25] Một ngày á  
 [04:27] Thì  
@@ -303,7 +300,7 @@
 [05:01] Thì bạn có vấn đề đấy  
 [05:02] Bạn có vấn đề nào khác  
 
-**Người tham gia (P1):**
+**Người tham gia (Đặng Minh Thu):**
 
 [05:03] Thực ra  
 [05:04] Có ví dụ như là  
@@ -341,7 +338,7 @@
 [05:23] Bạn không  
 [05:23] Bạn không đọc luôn  
 
-**Người tham gia (P1):**
+**Người tham gia (Đặng Minh Thu):**
 
 [05:24] Thực ra mình cũng không dám đọc hết  
 [05:25] Tại vì  
@@ -370,11 +367,7 @@
 [05:49] Khi mà  
 [05:50] Mình  
 
-**Người tham gia (P1):**
+**Người tham gia (Đặng Minh Thu):**
 
 [05:52] Ok  
 
-**(Không rõ người nói):**
-
-[05:53] Thì  
-[05:54] Bạn trong mình  
