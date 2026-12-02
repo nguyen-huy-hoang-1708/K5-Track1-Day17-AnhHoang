@@ -12,7 +12,7 @@ Nhóm **AnhHoang** — danh sách thành viên (họ tên, mã học viên) ở 
 
 ### 2.1 Solution — Gỡ solution khỏi hình thức cụ thể
 
-**Case đã chọn:** Case mở — Nhắn tin (Zalo / Messenger): Tóm tắt nhóm chat chưa đọc.
+**Case đã chọn:** Case mở — Nhắn tin: Tóm tắt nhóm chat chưa đọc.
 
 **Solution directive:** Khi người dùng mở một nhóm chat có nhiều tin chưa đọc, trên cùng hiện nút "Tóm tắt". AI dùng các tin chưa đọc, file và ảnh trong nhóm để: (1) tóm tắt các chủ đề chính đã bàn; (2) đánh dấu tin có nhắc tên mình hoặc đang chờ mình trả lời; (3) nhận ra các thông báo có hạn, ví dụ "nộp file trước 9h tối mai"; (4) cho nhảy thẳng tới tin gốc của từng ý.
 
