@@ -311,11 +311,11 @@
 [05:07] Mà kiểu  
 [05:08] Chắc là  
 [05:08] Mà kiểu  
-[05:08] Nói  
+[05:08] Mess *(sửa tay — bóc băng tự động: "Nói")*  
 [05:09] Bạn vào  
-[05:09] Vì game  
+[05:09] Build phase *(sửa tay — bóc băng tự động: "Vì game")*  
 [05:10] Nhưng mà kiểu  
-[05:11] Tập này  
+[05:11] Đợt này *(sửa tay — bóc băng tự động: "Tập này")*  
 [05:11] Mình bận quá  
 [05:11] Mình không xem được  
 [05:12] Mình cứ thấy  
